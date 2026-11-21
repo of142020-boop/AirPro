@@ -1,0 +1,14 @@
+.git
+.vscode
+.astro
+node_modules
+dist
+docs
+tools
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+scripts/research-*.mjs
+scripts/export-*.mjs

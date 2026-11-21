@@ -19,6 +19,9 @@ export interface ServiceContent {
   comparison?: Comparison;
 }
 export interface GuideContent {
+  summary?: string;
+  reviewedAt?: string;
+  faq?: { question: string; answer: string }[];
   illustration?: { src: string; alt: string; caption: string; width: number; height: number };
   slug: string;
   lead: string;

@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-11-20T19:29:19.315Z",
+  "completedAt": "2026-11-20T19:29:32.512Z",
+  "rawUniqueIdeaTexts": 1289,
+  "normalizedInventory": 1352,
+  "historicalInputCount": 131,
+  "historicalResults": 131,
+  "historicalWithVolume": 84,
+  "clusters": [
+    {
+      "id": "kitchen-selection",
+      "count": 980,
+      "hasMore": true
+    },
+    {
+      "id": "installation",
+      "count": 82,
+      "hasMore": false
+    },
+    {
+      "id": "bathroom",
+      "count": 125,
+      "hasMore": false
+    },
+    {
+      "id": "restaurant",
+      "count": 18,
+      "hasMore": false
+    },
+    {
+      "id": "industrial",
+      "count": 96,
+      "hasMore": false
+    },
+    {
+      "id": "maintenance",
+      "count": 121,
+      "hasMore": false
+    }
+  ],
+  "source": "Local Keyword_Studio API, Google Ads v26, Egypt, Arabic, GOOGLE_SEARCH",
+  "period": "November 2025 – October 2026",
+  "pagesBefore": 24,
+  "pagesAfter": 29,
+  "newPages": [
+    {
+      "path": "/blog/kitchen-hood-selection",
+      "keyword": "افضل شفاط مطبخ",
+      "volume": 720
+    },
+    {
+      "path": "/blog/ductless-kitchen-hood",
+      "keyword": "شفاط مطبخ بدون مدخنة",
+      "volume": 390
+    },
+    {
+      "path": "/blog/kitchen-hood-size",
+      "keyword": "مقاس شفاط المطبخ",
+      "volume": 880
+    },
+    {
+      "path": "/blog/kitchen-hood-filters",
+      "keyword": "فلتر شفاط مطبخ",
+      "volume": 260
+    },
+    {
+      "path": "/blog/bathroom-fan-selection",
+      "keyword": "شفاط حمام",
+      "volume": 3600
+    }
+  ],
+  "caveats": [
+    "Search volume is historical, not predicted organic visits.",
+    "Advertising competition is not organic SEO difficulty.",
+    "Close variants and related volumes must not be added as unique demand.",
+    "Null means unavailable, not zero.",
+    "Inventory topic rules are triage; the page map is the manually reviewed execution plan.",
+    "No Search Console query data or live ranking positions were available.",
+    "One kitchen ideas page has more results; the report is a bounded research sample, not every possible keyword."
+  ]
+}

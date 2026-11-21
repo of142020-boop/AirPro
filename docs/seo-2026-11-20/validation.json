@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-11-20T19:51:48.971Z",
+  "build": {
+    "status": "passed",
+    "htmlPages": 36
+  },
+  "seoChecks": {
+    "draft": "passed",
+    "launch": "passed",
+    "launchOrigin": "https://seo-validation.invalid",
+    "launchOutput": "unique temporary directory; actual draft output preserved"
+  },
+  "astroCheck": {
+    "errors": 0,
+    "warnings": 0,
+    "existingHints": 3
+  },
+  "browser": {
+    "blogGuides": 12,
+    "desktopHorizontalOverflow": false,
+    "mobileViewport": 390,
+    "mobilePageWidth": 375,
+    "faqExpansion": "passed",
+    "comparisonTable": "scrollable"
+  },
+  "publication": {
+    "deployed": false,
+    "indexingEnabled": false,
+    "reason": "Final domain and real service coverage not yet confirmed"
+  },
+  "limitations": [
+    "No live domain or Search Console performance data",
+    "No organic position or traffic increase has been measured",
+    "Manufacturer references explain principles; installation details depend on the actual model and site"
+  ]
+}

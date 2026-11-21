@@ -77,6 +77,14 @@
       {
         "href": "/blog/exhaust-duct-sizing",
         "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "اختيار شفاط المطبخ قبل الشراء"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "مقاس الشفاط وأبعاد الوحدة"
       }
     ]
   },
@@ -106,6 +114,10 @@
       {
         "href": "/blog/exhaust-duct-sizing",
         "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "أبعاد الشفاط المخفي وفتحة القص"
       }
     ]
   },
@@ -135,6 +147,10 @@
       {
         "href": "/blog/kitchen-hood-cleaning",
         "text": "تنظيف شفاط المطبخ"
+      },
+      {
+        "href": "/blog/ductless-kitchen-hood",
+        "text": "متى يناسبك الشفاط بدون مدخنة؟"
       }
     ]
   },
@@ -164,6 +180,10 @@
       {
         "href": "/blog/exhaust-duct-sizing",
         "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "الفرق بين الهرمي والمسطح والبلت إن"
       }
     ]
   },
@@ -251,6 +271,10 @@
       {
         "href": "/blog/bathroom-ventilation",
         "text": "شفاط سقف حمام"
+      },
+      {
+        "href": "/blog/bathroom-fan-selection",
+        "text": "اختيار شفاط حمام مناسب للمكان"
       }
     ]
   },
@@ -284,6 +308,10 @@
       {
         "href": "/blog/bathroom-ventilation",
         "text": "شفاط سقف حمام"
+      },
+      {
+        "href": "/blog/bathroom-fan-selection",
+        "text": "مقارنة طرق تهوية الحمام"
       }
     ]
   },
@@ -323,16 +351,16 @@
   },
   {
     "path": "/services/restaurants-hood",
-    "primary": "هود مطاعم",
+    "primary": "شفاطات مطاعم",
     "secondary": [
+      "هود مطاعم",
       "مداخن مطاعم",
-      "شفاطات مطاعم",
       "هود مطابخ مطاعم",
       "تصنيع هود مطاعم"
     ],
-    "title": "هود مطاعم: تصنيع وتركيب المداخن والدكت | إير برو",
-    "h1": "هود مطاعم وتصنيع وتركيب المداخن ومسار الشفط",
-    "description": "هود مطاعم ومداخن ودكت مع مراجعة معدات الطهي والبلاور وهواء التعويض. أرسل مخطط المطبخ لتحديد الخامات والمقاسات وعرض السعر.",
+    "title": "شفاطات مطاعم وهود ومداخن: تأسيس وتركيب | إير برو",
+    "h1": "شفاطات مطاعم وهود ومداخن: تجهيز نظام الشفط",
+    "description": "تأسيس وتركيب شفاطات مطاعم وهود ومداخن، مع مراجعة معدات الطهي والدكت والبلاور وهواء التعويض. أرسل المخطط لتحديد نطاق العمل وعرض السعر.",
     "group": "commercial",
     "intent": "commercial",
     "priority": "P1",
@@ -449,6 +477,10 @@
       {
         "href": "/blog/kitchen-hood-cleaning",
         "text": "تنظيف شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "فلاتر الدهون والكربون والتوافق"
       }
     ]
   },
@@ -544,6 +576,10 @@
       {
         "href": "/blog/exhaust-duct-sizing",
         "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "أبعاد الشفاط قبل تجهيز الفتحات"
       }
     ]
   },
@@ -573,6 +609,10 @@
       {
         "href": "/blog/kitchen-hood-cleaning",
         "text": "تنظيف شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "الفرق بين فلاتر الشفاط وطرق العناية"
       }
     ]
   },
@@ -631,6 +671,10 @@
       {
         "href": "/services/exhaust-ducts",
         "text": "دكت شفاط"
+      },
+      {
+        "href": "/blog/bathroom-fan-selection",
+        "text": "اختيار نوع شفاط الحمام ومقاسه"
       }
     ]
   },
@@ -718,6 +762,171 @@
       {
         "href": "/services/restaurant-hood-cleaning",
         "text": "تنظيف هود المطاعم"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "اختيار فلتر شفاط المطبخ الصحيح"
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-selection",
+    "primary": "افضل شفاط مطبخ",
+    "secondary": [
+      "شفاط مطبخ",
+      "شفاط بلت ان",
+      "الفرق بين الشفاط الهرمي والمسطح",
+      "شفاط مسطح",
+      "شفاط هرمي"
+    ],
+    "title": "أفضل شفاط مطبخ: كيف تختار النوع المناسب؟ | إير برو",
+    "h1": "أفضل شفاط مطبخ: مقارنة الأنواع قبل الشراء",
+    "description": "اختر شفاط المطبخ حسب الطرد أو الفلاتر والمقاس والصوت. قارن الهرمي والمسطح والبلت إن، وجهز بيانات التركيب قبل الشراء.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/ductless-kitchen-hood",
+        "text": "شفاط مطبخ بدون مدخنة"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "مقاس شفاط المطبخ"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/built-in-hood",
+        "text": "تجهيز وتركيب شفاط بلت إن"
+      }
+    ]
+  },
+  {
+    "path": "/blog/ductless-kitchen-hood",
+    "primary": "شفاط مطبخ بدون مدخنة",
+    "secondary": [
+      "افضل شفاط مطبخ بدون مدخنة",
+      "شفاط مطبخ بفلتر",
+      "شفاط بلت ان بدون مدخنة"
+    ],
+    "title": "شفاط مطبخ بدون مدخنة: الفلاتر والمزايا والقيود",
+    "h1": "شفاط مطبخ بدون مدخنة: متى يناسبك وما حدوده؟",
+    "description": "تعرف على شفاط المطبخ بدون مدخنة، والفرق بين الطرد وإعادة التدوير، ومتطلبات فلتر الكربون وفتحات الهواء قبل شراء الجهاز.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "مقارنة أنواع شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "اختيار فلتر الشفاط"
+      },
+      {
+        "href": "/services/flat-hood",
+        "text": "تركيب شفاط مسطح"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "مراجعة تأسيس شفاط المطبخ"
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-size",
+    "primary": "مقاس شفاط المطبخ",
+    "secondary": [
+      "شفاط مطبخ 60 سم",
+      "شفاط مطبخ 90 سم",
+      "ارتفاع شفاط المطبخ عن البوتاجاز",
+      "مقاسات شفاطات البلت ان"
+    ],
+    "title": "مقاس شفاط المطبخ: العرض والارتفاع وفتحة البلت إن",
+    "h1": "مقاس شفاط المطبخ: 60 أم 90 سم وما أبعاد التركيب؟",
+    "description": "راجع مقاس شفاط المطبخ وعرضه وفتحة البلت إن وارتفاعه عن البوتاجاز. تعرّف إلى القياسات المطلوبة قبل الشراء وقص وحدة المطبخ.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "اختيار نوع شفاط المطبخ"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/services/built-in-hood",
+        "text": "تركيب الشفاط المخفي داخل الوحدة"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "تأسيس وتركيب شفاط المطبخ"
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-filters",
+    "primary": "فلتر شفاط مطبخ",
+    "secondary": [
+      "فلتر كربون للشفاط",
+      "فلتر كربون شفاط",
+      "كيفية تنظيف فلتر الشفاط الكربون"
+    ],
+    "title": "فلتر شفاط مطبخ: الدهون والكربون والتوافق والتنظيف",
+    "h1": "فلتر شفاط مطبخ: اختيار فلتر الدهون أو الكربون",
+    "description": "اعرف الفرق بين فلتر الدهون وفلتر الكربون للشفاط، وكيف تطابق القطعة مع الموديل وتحدد التنظيف أو الاستبدال دون إتلاف الفلتر.",
+    "group": "maintenance",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/ductless-kitchen-hood",
+        "text": "فهم وضع إعادة تدوير الهواء"
+      },
+      {
+        "href": "/blog/kitchen-hood-cleaning",
+        "text": "تنظيف شفاط المطبخ والفلاتر"
+      },
+      {
+        "href": "/services/maintenance",
+        "text": "فحص وصيانة شفاط المطبخ"
+      }
+    ]
+  },
+  {
+    "path": "/blog/bathroom-fan-selection",
+    "primary": "شفاط حمام",
+    "secondary": [
+      "افضل شفاط حمام",
+      "مقاسات شفاط الحمام",
+      "شفاط حمام صامت",
+      "تهوية الحمام بدون شباك"
+    ],
+    "title": "شفاط حمام: اختيار المقاس والصوت ومسار التهوية",
+    "h1": "شفاط حمام: كيف تختار المقاس والنوع والصوت المناسب؟",
+    "description": "قارن شفاط الحمام الحائطي والسقفي ومروحة الدكت، وافهم المقاسات وبيانات الصوت ومسار الطرد قبل الشراء أو استبدال الجهاز.",
+    "group": "bathroom",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/bathroom-ventilation",
+        "text": "تأسيس شفاط سقف حمام قبل الجبس"
+      },
+      {
+        "href": "/services/bathroom-fans",
+        "text": "تركيب شفاط حمام"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شبكة شفط مركزي للحمامات"
       }
     ]
   }

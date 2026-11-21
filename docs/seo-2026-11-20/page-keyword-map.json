@@ -1,0 +1,3552 @@
+[
+  {
+    "path": "/",
+    "primary": "تركيب شفاطات",
+    "secondary": [
+      "تأسيس شفاطات",
+      "تركيب بلاورات",
+      "أنظمة التهوية"
+    ],
+    "title": "تركيب شفاطات وتأسيس بلاورات وأنظمة تهوية | إير برو",
+    "h1": "تركيب شفاطات وتأسيس البلاورات وأنظمة التهوية",
+    "description": "تركيب شفاطات المطابخ والحمامات، وتأسيس هود المطاعم والبلاورات والدكت. أرسل صور الموقع وبيانات الجهاز لتحديد نطاق التنفيذ وعرض السعر.",
+    "group": "all",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/services/industrial-blowers",
+        "text": "شفاط صناعي"
+      },
+      {
+        "href": "/services/restaurants-hood",
+        "text": "هود مطاعم"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاطات",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection",
+        "installation"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تأسيس شفاطات",
+        "volume": null
+      },
+      {
+        "keyword": "تركيب بلاورات",
+        "volume": null
+      },
+      {
+        "keyword": "أنظمة التهوية",
+        "volume": 10
+      }
+    ]
+  },
+  {
+    "path": "/services",
+    "primary": "خدمات الشفاطات والتهوية",
+    "secondary": [
+      "تأسيس الشفاطات والبلاورات",
+      "تركيب أنظمة التهوية"
+    ],
+    "title": "خدمات الشفاطات والتهوية والبلاورات والدكت | إير برو",
+    "h1": "خدمات الشفاطات والتهوية: اختر نطاق مشروعك",
+    "description": "تصفح خدمات الشفاطات المنزلية والشفط المركزي والبلاورات وهود المطاعم والدكت والصيانة، وحدد الخدمة المناسبة قبل طلب المعاينة.",
+    "group": "all",
+    "intent": "navigation",
+    "priority": "P1",
+    "related": [],
+    "primaryMetrics": {
+      "keyword": "خدمات الشفاطات والتهوية",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.510Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تأسيس الشفاطات والبلاورات",
+        "volume": null
+      },
+      {
+        "keyword": "تركيب أنظمة التهوية",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/home-hood",
+    "primary": "تركيب شفاط مطبخ",
+    "secondary": [
+      "تأسيس شفاط المطبخ",
+      "تركيب مدخنة شفاط مطبخ",
+      "فني تركيب شفاط المطبخ"
+    ],
+    "title": "تركيب شفاط مطبخ وتأسيس الدكت | اطلب عرض سعر",
+    "h1": "تركيب شفاط مطبخ وتأسيس الدكت قبل التشطيب",
+    "description": "تركيب شفاط مطبخ وتأسيس مسار الدكت لتفادي ضعف السحب ورجوع الروائح. نراجع مقاس المخرج والتثبيت قبل التنفيذ. أرسل موديل جهازك واطلب عرض سعر.",
+    "group": "home",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/built-in-hood",
+        "text": "تركيب شفاط بلت ان"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/services/maintenance",
+        "text": "صيانة شفاط المطبخ"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "اختيار شفاط المطبخ قبل الشراء"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "مقاس الشفاط وأبعاد الوحدة"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 260,
+      "competition": "LOW",
+      "competitionIndex": 16,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "installation"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/home-hood",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تأسيس شفاط المطبخ",
+        "volume": 90
+      },
+      {
+        "keyword": "تركيب مدخنة شفاط مطبخ",
+        "volume": 170
+      },
+      {
+        "keyword": "فني تركيب شفاط المطبخ",
+        "volume": 70
+      }
+    ]
+  },
+  {
+    "path": "/services/built-in-hood",
+    "primary": "تركيب شفاط بلت ان",
+    "secondary": [
+      "تأسيس شفاط بلت ان",
+      "تركيب شفاط مخفي",
+      "وحدة الشفاط المخفي"
+    ],
+    "title": "تركيب شفاط بلت ان وتنسيق وحدة المطبخ | إير برو",
+    "h1": "تركيب شفاط بلت ان وتأسيس الشفاط المخفي",
+    "description": "تركيب شفاط بلت ان مع مراجعة مخطط القص ووحدة المطبخ والدكت وفتحة الصيانة. أرسل الموديل وصور الوحدة لتحديد التجهيزات وعرض السعر.",
+    "group": "home",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "أبعاد الشفاط المخفي وفتحة القص"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط بلت ان",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 20,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/built-in-hood",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تأسيس شفاط بلت ان",
+        "volume": null
+      },
+      {
+        "keyword": "تركيب شفاط مخفي",
+        "volume": 10
+      },
+      {
+        "keyword": "وحدة الشفاط المخفي",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/flat-hood",
+    "primary": "تركيب شفاط مسطح",
+    "secondary": [
+      "شفاط مسطح بدون مدخنة",
+      "فلتر كربون للشفاط",
+      "تركيب شفاط تحت الدولاب"
+    ],
+    "title": "تركيب شفاط مسطح بالطرد أو الفلاتر | إير برو",
+    "h1": "تركيب شفاط مسطح أسفل وحدات المطبخ",
+    "description": "تركيب شفاط مسطح مع تحديد الطرد الخارجي أو إعادة التدوير ومراجعة التثبيت والفلاتر. أرسل رقم الموديل وصور المكان لطلب عرض سعر.",
+    "group": "home",
+    "intent": "commercial",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/maintenance",
+        "text": "صيانة شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-cleaning",
+        "text": "تنظيف شفاط المطبخ"
+      },
+      {
+        "href": "/blog/ductless-kitchen-hood",
+        "text": "متى يناسبك الشفاط بدون مدخنة؟"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط مسطح",
+      "closeVariants": [],
+      "volume": 40,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/flat-hood",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط مسطح بدون مدخنة",
+        "volume": 20
+      },
+      {
+        "keyword": "فلتر كربون للشفاط",
+        "volume": 170
+      },
+      {
+        "keyword": "تركيب شفاط تحت الدولاب",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/pyramid-hood",
+    "primary": "تركيب شفاط هرمي",
+    "secondary": [
+      "تركيب الشفاط الهرمى",
+      "تركيب مدخنة شفاط هرمي",
+      "غطاء مدخنة الشفاط"
+    ],
+    "title": "تركيب شفاط هرمي ومدخنة فوق البوتاجاز | إير برو",
+    "h1": "تركيب شفاط هرمي وتنسيق المدخنة ومسار الطرد",
+    "description": "تركيب شفاط هرمي مع مراجعة الحائط وارتفاع الجهاز والدكت وغطاء المدخنة. أرسل الموديل وصور المطبخ لتحديد نطاق العمل والتكلفة.",
+    "group": "home",
+    "intent": "commercial",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "الفرق بين الهرمي والمسطح والبلت إن"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط هرمي",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 24,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/pyramid-hood",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تركيب الشفاط الهرمى",
+        "volume": 20
+      },
+      {
+        "keyword": "تركيب مدخنة شفاط هرمي",
+        "volume": null
+      },
+      {
+        "keyword": "غطاء مدخنة الشفاط",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/toshiba-hoods",
+    "primary": "تركيب شفاط توشيبا",
+    "secondary": [
+      "تركيب شفاط توشيبا في الشباك",
+      "مقاس فتحة شفاط توشيبا",
+      "شفاط توشيبا للمطبخ والحمام"
+    ],
+    "title": "تركيب شفاط توشيبا للحائط والشباك | خدمة مستقلة",
+    "h1": "تركيب شفاط توشيبا للمطبخ والحمام حسب الموديل",
+    "description": "تركيب شفاط توشيبا مع مراجعة فتحة الحائط أو الشباك والتوصيلات. خدمة مستقلة؛ أرسل رقم الموديل وصور الموضع لتحديد متطلبات التركيب.",
+    "group": "home",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/window-hood",
+        "text": "تركيب شفاط المطبخ على الشباك"
+      },
+      {
+        "href": "/services/bathroom-fans",
+        "text": "تركيب شفاط حمام"
+      },
+      {
+        "href": "/services/maintenance",
+        "text": "صيانة شفاط المطبخ"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط توشيبا",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "installation"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/toshiba-hoods",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تركيب شفاط توشيبا في الشباك",
+        "volume": null
+      },
+      {
+        "keyword": "مقاس فتحة شفاط توشيبا",
+        "volume": null
+      },
+      {
+        "keyword": "شفاط توشيبا للمطبخ والحمام",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/window-hood",
+    "primary": "تركيب شفاط المطبخ على الشباك",
+    "secondary": [
+      "تركيب شفاط في الزجاج",
+      "شفاط شباك المطبخ",
+      "تركيب شفاط على شباك خشب"
+    ],
+    "title": "تركيب شفاط المطبخ على الشباك والزجاج | إير برو",
+    "h1": "تركيب شفاط المطبخ على الشباك: زجاج أو إطار مناسب",
+    "description": "تركيب شفاط المطبخ على الشباك مع مراجعة نوع الزجاج ومقاس القص والإطار. أرسل صور الشباك وموديل الجهاز قبل تجهيز الفتحة.",
+    "group": "home",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/toshiba-hoods",
+        "text": "تركيب شفاط توشيبا"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/blog/how-to-install-kitchen-hood",
+        "text": "طريقة تركيب شفاط المطبخ"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط المطبخ على الشباك",
+      "closeVariants": [],
+      "volume": 390,
+      "competition": "LOW",
+      "competitionIndex": 9,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection",
+        "installation"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/window-hood",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تركيب شفاط في الزجاج",
+        "volume": 10
+      },
+      {
+        "keyword": "شفاط شباك المطبخ",
+        "volume": null
+      },
+      {
+        "keyword": "تركيب شفاط على شباك خشب",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/bathroom-fans",
+    "primary": "تركيب شفاط حمام",
+    "secondary": [
+      "شفاط سقف حمام",
+      "تأسيس شفاط حمام",
+      "شفاط حمام بدون شباك"
+    ],
+    "title": "تركيب شفاط حمام وتأسيس الدكت السقفي | إير برو",
+    "h1": "تركيب شفاط حمام حائطي أو سقفي وتأسيس مسار الطرد",
+    "description": "تركيب شفاط حمام ومراجعة الدكت والرطوبة ومكان الكهرباء، بما يشمل الشفاط السقفي. أرسل صور السقف والمخرج لتحديد المعاينة والتكلفة.",
+    "group": "ventilation",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/blog/bathroom-ventilation",
+        "text": "شفاط سقف حمام"
+      },
+      {
+        "href": "/blog/bathroom-fan-selection",
+        "text": "اختيار شفاط حمام مناسب للمكان"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تركيب شفاط حمام",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 21,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "bathroom"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/bathroom-fans",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط سقف حمام",
+        "volume": 480
+      },
+      {
+        "keyword": "تأسيس شفاط حمام",
+        "volume": null
+      },
+      {
+        "keyword": "شفاط حمام بدون شباك",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/central-exhaust",
+    "primary": "شفاط مركزي",
+    "secondary": [
+      "شفاط مركزي للمطبخ",
+      "شفاط حمام مركزي",
+      "تأسيس شفط مركزي"
+    ],
+    "title": "شفاط مركزي: تأسيس وتركيب شبكة السحب | إير برو",
+    "h1": "شفاط مركزي وتأسيس شبكة تهوية للمطبخ أو الحمامات",
+    "description": "تأسيس شفاط مركزي مع مراجعة نقاط السحب والدكت وهواء التعويض وفتحات الصيانة. أرسل المخطط وبيانات الاستخدام لطلب عرض نطاق العمل.",
+    "group": "ventilation",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/industrial-blowers",
+        "text": "شفاط صناعي"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/services/blower-maintenance",
+        "text": "صيانة بلاور هواء"
+      },
+      {
+        "href": "/blog/bathroom-ventilation",
+        "text": "شفاط سقف حمام"
+      },
+      {
+        "href": "/blog/bathroom-fan-selection",
+        "text": "مقارنة طرق تهوية الحمام"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "شفاط مركزي",
+      "closeVariants": [],
+      "volume": 590,
+      "competition": "MEDIUM",
+      "competitionIndex": 46,
+      "bidLow": 91.132281,
+      "bidHigh": 156.562415,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection",
+        "industrial"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/central-exhaust",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط مركزي للمطبخ",
+        "volume": 260
+      },
+      {
+        "keyword": "شفاط حمام مركزي",
+        "volume": 20
+      },
+      {
+        "keyword": "تأسيس شفط مركزي",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/industrial-blowers",
+    "primary": "شفاط صناعي",
+    "secondary": [
+      "شفاط هواء صناعي",
+      "بلاور مطاعم",
+      "بلاور طرد مركزي",
+      "شفاطات مصانع"
+    ],
+    "title": "شفاط صناعي وتركيب بلاورات المطاعم والتهوية | إير برو",
+    "h1": "شفاط صناعي وتركيب بلاورات طرد مركزي للتهوية",
+    "description": "تركيب شفاط صناعي وبلاور تهوية بحسب التدفق والضغط وطبيعة الهواء. أرسل لوحة البيانات ومسار الدكت لمراجعة الربط والتثبيت وعرض السعر.",
+    "group": "ventilation",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/services/restaurants-hood",
+        "text": "هود مطاعم"
+      },
+      {
+        "href": "/services/blower-maintenance",
+        "text": "صيانة بلاور هواء"
+      },
+      {
+        "href": "/blog/blower-selection",
+        "text": "بلاور شفط وطرد"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "شفاط صناعي",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 25,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "industrial"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/industrial-blowers",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط هواء صناعي",
+        "volume": 110
+      },
+      {
+        "keyword": "بلاور مطاعم",
+        "volume": null
+      },
+      {
+        "keyword": "بلاور طرد مركزي",
+        "volume": null
+      },
+      {
+        "keyword": "شفاطات مصانع",
+        "volume": 210
+      }
+    ]
+  },
+  {
+    "path": "/services/restaurants-hood",
+    "primary": "شفاطات مطاعم",
+    "secondary": [
+      "هود مطاعم",
+      "مداخن مطاعم",
+      "هود مطابخ مطاعم",
+      "تصنيع هود مطاعم"
+    ],
+    "title": "شفاطات مطاعم وهود ومداخن: تأسيس وتركيب | إير برو",
+    "h1": "شفاطات مطاعم وهود ومداخن: تجهيز نظام الشفط",
+    "description": "تأسيس وتركيب شفاطات مطاعم وهود ومداخن، مع مراجعة معدات الطهي والدكت والبلاور وهواء التعويض. أرسل المخطط لتحديد نطاق العمل وعرض السعر.",
+    "group": "commercial",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/industrial-blowers",
+        "text": "شفاط صناعي"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/services/restaurant-hood-cleaning",
+        "text": "تنظيف هود المطاعم"
+      },
+      {
+        "href": "/blog/restaurant-ventilation",
+        "text": "تهوية المطاعم"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "شفاطات مطاعم",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "MEDIUM",
+      "competitionIndex": 65,
+      "bidLow": 33.906001,
+      "bidHigh": 176.971675,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "restaurant"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": null,
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "هود مطاعم",
+        "volume": 90
+      },
+      {
+        "keyword": "مداخن مطاعم",
+        "volume": 50
+      },
+      {
+        "keyword": "هود مطابخ مطاعم",
+        "volume": 70
+      },
+      {
+        "keyword": "تصنيع هود مطاعم",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/exhaust-ducts",
+    "primary": "دكت شفاط",
+    "secondary": [
+      "دكت تهوية",
+      "تركيب دكت شفاط",
+      "دكت صاج",
+      "دكت شفاط المطبخ"
+    ],
+    "title": "دكت شفاط وتهوية: تأسيس وتركيب مجاري الطرد | إير برو",
+    "h1": "دكت شفاط وتهوية: تأسيس المسار والوصلات وفتحات التنظيف",
+    "description": "تأسيس وتركيب دكت شفاط وتهوية مع مراجعة الخامة والمقاس والوصلات ومسار الطرد. أرسل المخطط وصور المكان لعرض يوضح نطاق الأعمال.",
+    "group": "ducts",
+    "intent": "commercial",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/restaurants-hood",
+        "text": "هود مطاعم"
+      },
+      {
+        "href": "/services/ac-ducts",
+        "text": "دكت تكييف"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "دكت شفاط",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "MEDIUM",
+      "competitionIndex": 41,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/exhaust-ducts",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "دكت تهوية",
+        "volume": 10
+      },
+      {
+        "keyword": "تركيب دكت شفاط",
+        "volume": 10
+      },
+      {
+        "keyword": "دكت صاج",
+        "volume": 30
+      },
+      {
+        "keyword": "دكت شفاط المطبخ",
+        "volume": 20
+      }
+    ]
+  },
+  {
+    "path": "/services/ac-ducts",
+    "primary": "دكت تكييف",
+    "secondary": [
+      "تركيب دكت تكييف",
+      "عزل دكت التكييف",
+      "صاج التكييف",
+      "مجاري الهواء"
+    ],
+    "title": "دكت تكييف: تصنيع وتركيب وعزل مجاري الهواء | إير برو",
+    "h1": "دكت تكييف وتصنيع وتركيب وعزل مجاري الهواء",
+    "description": "تنفيذ دكت تكييف حسب مخطط المشروع مع تحديد الأبعاد والعزل والوصلات وفتحات الصيانة. أرسل الرسومات والكميات لمراجعة نطاق العمل والتكلفة.",
+    "group": "ducts",
+    "intent": "commercial",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/blog/restaurant-ventilation",
+        "text": "تهوية المطاعم"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "دكت تكييف",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "industrial"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/ac-ducts",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تركيب دكت تكييف",
+        "volume": 10
+      },
+      {
+        "keyword": "عزل دكت التكييف",
+        "volume": 30
+      },
+      {
+        "keyword": "صاج التكييف",
+        "volume": 50
+      },
+      {
+        "keyword": "مجاري الهواء",
+        "volume": 10
+      }
+    ]
+  },
+  {
+    "path": "/services/maintenance",
+    "primary": "صيانة شفاط المطبخ",
+    "secondary": [
+      "تصليح شفاط مطبخ",
+      "صيانة شفاطات مطابخ",
+      "ضعف سحب الشفاط"
+    ],
+    "title": "صيانة شفاط المطبخ وتصليح ضعف السحب | إير برو",
+    "h1": "صيانة شفاط المطبخ وتشخيص الأعطال والضوضاء",
+    "description": "صيانة شفاط المطبخ وتشخيص ضعف السحب والاهتزاز وحالة الفلاتر قبل تغيير الأجزاء. أرسل وصف العطل والموديل لتحديد الزيارة والتكلفة.",
+    "group": "maintenance",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/restaurant-hood-cleaning",
+        "text": "تنظيف هود المطاعم"
+      },
+      {
+        "href": "/blog/kitchen-hood-repairs",
+        "text": "ضعف سحب شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-cleaning",
+        "text": "تنظيف شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "فلاتر الدهون والكربون والتوافق"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "صيانة شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 10,
+      "bidLow": 14.363658,
+      "bidHigh": 34.238226,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection",
+        "maintenance"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/maintenance",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تصليح شفاط مطبخ",
+        "volume": 140
+      },
+      {
+        "keyword": "صيانة شفاطات مطابخ",
+        "volume": 70
+      },
+      {
+        "keyword": "ضعف سحب الشفاط",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/services/restaurant-hood-cleaning",
+    "primary": "تنظيف هود المطاعم",
+    "secondary": [
+      "شركة تنظيف هود المطاعم",
+      "تنظيف مداخن المطاعم",
+      "صيانة مداخن المطاعم"
+    ],
+    "title": "تنظيف هود المطاعم والمداخن ومجاري الدهون | إير برو",
+    "h1": "تنظيف هود المطاعم والمداخن وفحص تراكم الدهون",
+    "description": "تنظيف هود المطاعم ومراجعة مجاري الدهون والمداخن ونقاط الوصول. أرسل صور الشبكة لتحديد نطاق التنظيف والتوقف المطلوب وعرض السعر.",
+    "group": "maintenance",
+    "intent": "commercial",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/restaurants-hood",
+        "text": "هود مطاعم"
+      },
+      {
+        "href": "/services/blower-maintenance",
+        "text": "صيانة بلاور هواء"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/blog/restaurant-ventilation",
+        "text": "تهوية المطاعم"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تنظيف هود المطاعم",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "MEDIUM",
+      "competitionIndex": 39,
+      "bidLow": 11.493757,
+      "bidHigh": 41.848616,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "restaurant"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/restaurant-hood-cleaning",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شركة تنظيف هود المطاعم",
+        "volume": 20
+      },
+      {
+        "keyword": "تنظيف مداخن المطاعم",
+        "volume": 10
+      },
+      {
+        "keyword": "صيانة مداخن المطاعم",
+        "volume": 10
+      }
+    ]
+  },
+  {
+    "path": "/services/blower-maintenance",
+    "primary": "صيانة بلاور هواء",
+    "secondary": [
+      "تصليح بلاور هواء",
+      "صيانة بلاورات",
+      "اهتزاز البلاور",
+      "ضعف سحب البلاور"
+    ],
+    "title": "صيانة بلاور هواء وتشخيص الاهتزاز وضعف السحب | إير برو",
+    "h1": "صيانة بلاور هواء للتهوية وتشخيص الاهتزاز وضعف السحب",
+    "description": "صيانة بلاور هواء وفحص التثبيت والدوران والمحامل والسيور عند وجودها. أرسل لوحة البيانات ووصف العطل لتحديد نطاق الفحص والإصلاح.",
+    "group": "maintenance",
+    "intent": "commercial",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/industrial-blowers",
+        "text": "شفاط صناعي"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/services/restaurant-hood-cleaning",
+        "text": "تنظيف هود المطاعم"
+      },
+      {
+        "href": "/blog/blower-selection",
+        "text": "بلاور شفط وطرد"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "صيانة بلاور هواء",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "maintenance"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/services/blower-maintenance",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تصليح بلاور هواء",
+        "volume": 10
+      },
+      {
+        "keyword": "صيانة بلاورات",
+        "volume": null
+      },
+      {
+        "keyword": "اهتزاز البلاور",
+        "volume": null
+      },
+      {
+        "keyword": "ضعف سحب البلاور",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/blog/how-to-install-kitchen-hood",
+    "primary": "طريقة تركيب شفاط المطبخ",
+    "secondary": [
+      "تجهيز تركيب شفاط المطبخ",
+      "تأسيس فتحة شفاط المطبخ"
+    ],
+    "title": "طريقة تركيب شفاط المطبخ وتجهيز الدكت والفتحات",
+    "h1": "طريقة تركيب شفاط المطبخ: ما الذي تجهزه قبل الزيارة؟",
+    "description": "دليل تجهيز تركيب شفاط المطبخ: الموديل ومسار الهواء ومقاسات القص والتثبيت والكهرباء، مع قائمة مراجعة قبل حجز الفني.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/window-hood",
+        "text": "تركيب شفاط المطبخ على الشباك"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "أبعاد الشفاط قبل تجهيز الفتحات"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "طريقة تركيب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 4,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/blog/how-to-install-kitchen-hood",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تجهيز تركيب شفاط المطبخ",
+        "volume": null
+      },
+      {
+        "keyword": "تأسيس فتحة شفاط المطبخ",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-repairs",
+    "primary": "ضعف سحب شفاط المطبخ",
+    "secondary": [
+      "صوت شفاط المطبخ عالي",
+      "رجوع روائح الشفاط",
+      "أعطال شفاط المطبخ"
+    ],
+    "title": "ضعف سحب شفاط المطبخ: الأسباب والضوضاء والحلول",
+    "h1": "ضعف سحب شفاط المطبخ: كيف تحدد سبب المشكلة؟",
+    "description": "أسباب ضعف سحب شفاط المطبخ والضوضاء وارتداد الروائح، وملاحظات تساعدك على طلب التشخيص دون فك المحرك أو التوصيلات.",
+    "group": "maintenance",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/maintenance",
+        "text": "صيانة شفاط المطبخ"
+      },
+      {
+        "href": "/services/blower-maintenance",
+        "text": "صيانة بلاور هواء"
+      },
+      {
+        "href": "/blog/kitchen-hood-cleaning",
+        "text": "تنظيف شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "الفرق بين فلاتر الشفاط وطرق العناية"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "ضعف سحب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.510Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "maintenance"
+      ],
+      "evidence": "Keyword Studio / Keyword Planner ideas"
+    },
+    "beforeOwner": "/blog/kitchen-hood-repairs",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "صوت شفاط المطبخ عالي",
+        "volume": 10
+      },
+      {
+        "keyword": "رجوع روائح الشفاط",
+        "volume": null
+      },
+      {
+        "keyword": "أعطال شفاط المطبخ",
+        "volume": 70
+      }
+    ]
+  },
+  {
+    "path": "/blog/blower-selection",
+    "primary": "بلاور شفط وطرد",
+    "secondary": [
+      "بلاور طرد مركزي",
+      "اختيار بلاور تهوية",
+      "حساب قدرة البلاور"
+    ],
+    "title": "بلاور شفط وطرد: جهاز تنظيف أم بلاور تهوية؟",
+    "h1": "بلاور شفط وطرد: الفرق بين جهاز التنظيف وبلاور التهوية",
+    "description": "تعرف على الفرق بين البلاور اليدوي وبلاور التهوية، ودور التدفق والضغط وطبيعة الهواء في اختيار شفاط صناعي وربطه بالدكت.",
+    "group": "ventilation",
+    "intent": "informational",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/industrial-blowers",
+        "text": "شفاط صناعي"
+      },
+      {
+        "href": "/services/blower-maintenance",
+        "text": "صيانة بلاور هواء"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "بلاور شفط وطرد",
+      "closeVariants": [],
+      "volume": 1000,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.61133,
+      "bidHigh": 2.386498,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1300"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "1600"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "1300"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "1300"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/blog/blower-selection",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "بلاور طرد مركزي",
+        "volume": null
+      },
+      {
+        "keyword": "اختيار بلاور تهوية",
+        "volume": null
+      },
+      {
+        "keyword": "حساب قدرة البلاور",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/blog/bathroom-ventilation",
+    "primary": "شفاط سقف حمام",
+    "secondary": [
+      "شفاط حمام بدون شباك",
+      "تأسيس شفاط حمام",
+      "شفاط حمام سقف"
+    ],
+    "title": "شفاط سقف حمام: اختيار المسار والتأسيس قبل الجبس",
+    "h1": "شفاط سقف حمام: كيف تجهز التهوية قبل إغلاق السقف؟",
+    "description": "دليل شفاط سقف الحمام: مسار الطرد وهواء التعويض وفتحة الصيانة ومكان الكهرباء، وما يجب مراجعته في الحمام بدون شباك.",
+    "group": "ventilation",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/bathroom-fans",
+        "text": "تركيب شفاط حمام"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/blog/bathroom-fan-selection",
+        "text": "اختيار نوع شفاط الحمام ومقاسه"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "شفاط سقف حمام",
+      "closeVariants": [],
+      "volume": 480,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.64755,
+      "bidHigh": 2.820172,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "bathroom"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/blog/bathroom-ventilation",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط حمام بدون شباك",
+        "volume": null
+      },
+      {
+        "keyword": "تأسيس شفاط حمام",
+        "volume": null
+      },
+      {
+        "keyword": "شفاط حمام سقف",
+        "volume": 320
+      }
+    ]
+  },
+  {
+    "path": "/blog/exhaust-duct-sizing",
+    "primary": "مقاس دكت شفاط المطبخ",
+    "secondary": [
+      "قطر ماسورة الشفاط",
+      "دكت شفاط المطبخ",
+      "مقاومة دكت الشفاط"
+    ],
+    "title": "مقاس دكت شفاط المطبخ: القطر والأكواع والخامة",
+    "h1": "مقاس دكت شفاط المطبخ: لماذا لا يصلح قطر واحد للجميع؟",
+    "description": "كيف تختار مقاس دكت شفاط المطبخ من دليل الجهاز ومسار الطرد، وتأثير الأكواع والخامة والتضييق على السحب والضوضاء.",
+    "group": "ducts",
+    "intent": "informational",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      },
+      {
+        "href": "/services/ac-ducts",
+        "text": "دكت تكييف"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "مقاس دكت شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 29,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/blog/exhaust-duct-sizing",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "قطر ماسورة الشفاط",
+        "volume": null
+      },
+      {
+        "keyword": "دكت شفاط المطبخ",
+        "volume": 20
+      },
+      {
+        "keyword": "مقاومة دكت الشفاط",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/blog/restaurant-ventilation",
+    "primary": "تهوية المطاعم",
+    "secondary": [
+      "هواء التعويض للمطاعم",
+      "اختيار هود المطعم",
+      "بلاور مطاعم"
+    ],
+    "title": "تهوية المطاعم: الهود والبلاور والدكت وهواء التعويض",
+    "h1": "تهوية المطاعم: ما الذي يربط الهود بالبلاور وهواء التعويض؟",
+    "description": "دليل تجهيز طلب تهوية المطاعم: معدات الطهي والتقاط الدخان ومجرى الدهون والبلاور والهواء البديل والتنسيق مع مختصي المشروع.",
+    "group": "commercial",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/restaurants-hood",
+        "text": "هود مطاعم"
+      },
+      {
+        "href": "/services/industrial-blowers",
+        "text": "شفاط صناعي"
+      },
+      {
+        "href": "/services/restaurant-hood-cleaning",
+        "text": "تنظيف هود المطاعم"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تهوية المطاعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.510Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "restaurant"
+      ],
+      "evidence": "Keyword Studio / Keyword Planner ideas"
+    },
+    "beforeOwner": "/blog/restaurant-ventilation",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "هواء التعويض للمطاعم",
+        "volume": null
+      },
+      {
+        "keyword": "اختيار هود المطعم",
+        "volume": null
+      },
+      {
+        "keyword": "بلاور مطاعم",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-cleaning",
+    "primary": "تنظيف شفاط المطبخ",
+    "secondary": [
+      "تنظيف شفاط المطبخ من الدهون والشحوم",
+      "تنظيف فلتر شفاط المطبخ",
+      "طريقة تنظيف الشفاط"
+    ],
+    "title": "تنظيف شفاط المطبخ والفلاتر: ما الذي يسمح به الدليل؟",
+    "h1": "تنظيف شفاط المطبخ: الدهون والفلاتر وحدود التنظيف المنزلي",
+    "description": "تنظيف شفاط المطبخ والفلاتر حسب تعليمات الموديل، والفرق بين فلتر الدهون والكربون ومتى تتوقف عن التنظيف وتطلب الصيانة.",
+    "group": "maintenance",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/services/maintenance",
+        "text": "صيانة شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-repairs",
+        "text": "ضعف سحب شفاط المطبخ"
+      },
+      {
+        "href": "/services/restaurant-hood-cleaning",
+        "text": "تنظيف هود المطاعم"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "اختيار فلتر شفاط المطبخ الصحيح"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "تنظيف شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 1,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "maintenance"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": "/blog/kitchen-hood-cleaning",
+    "implementation": "تحسين صفحة قائمة",
+    "secondaryMetrics": [
+      {
+        "keyword": "تنظيف شفاط المطبخ من الدهون والشحوم",
+        "volume": 170
+      },
+      {
+        "keyword": "تنظيف فلتر شفاط المطبخ",
+        "volume": 10
+      },
+      {
+        "keyword": "طريقة تنظيف الشفاط",
+        "volume": 90
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-selection",
+    "primary": "افضل شفاط مطبخ",
+    "secondary": [
+      "شفاط مطبخ",
+      "شفاط بلت ان",
+      "الفرق بين الشفاط الهرمي والمسطح",
+      "شفاط مسطح",
+      "شفاط هرمي"
+    ],
+    "title": "أفضل شفاط مطبخ: كيف تختار النوع المناسب؟ | إير برو",
+    "h1": "أفضل شفاط مطبخ: مقارنة الأنواع قبل الشراء",
+    "description": "اختر شفاط المطبخ حسب الطرد أو الفلاتر والمقاس والصوت. قارن الهرمي والمسطح والبلت إن، وجهز بيانات التركيب قبل الشراء.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/ductless-kitchen-hood",
+        "text": "شفاط مطبخ بدون مدخنة"
+      },
+      {
+        "href": "/blog/kitchen-hood-size",
+        "text": "مقاس شفاط المطبخ"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "تركيب شفاط مطبخ"
+      },
+      {
+        "href": "/services/built-in-hood",
+        "text": "تجهيز وتركيب شفاط بلت إن"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "افضل شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 720,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.08892,
+      "bidHigh": 9.315647,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "590"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection",
+        "bathroom"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": null,
+    "implementation": "دليل جديد لفجوة مستقلة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط مطبخ",
+        "volume": 18100
+      },
+      {
+        "keyword": "شفاط بلت ان",
+        "volume": 2900
+      },
+      {
+        "keyword": "الفرق بين الشفاط الهرمي والمسطح",
+        "volume": 40
+      },
+      {
+        "keyword": "شفاط مسطح",
+        "volume": 1000
+      },
+      {
+        "keyword": "شفاط هرمي",
+        "volume": 880
+      }
+    ]
+  },
+  {
+    "path": "/blog/ductless-kitchen-hood",
+    "primary": "شفاط مطبخ بدون مدخنة",
+    "secondary": [
+      "افضل شفاط مطبخ بدون مدخنة",
+      "شفاط مطبخ بفلتر",
+      "شفاط بلت ان بدون مدخنة"
+    ],
+    "title": "شفاط مطبخ بدون مدخنة: الفلاتر والمزايا والقيود",
+    "h1": "شفاط مطبخ بدون مدخنة: متى يناسبك وما حدوده؟",
+    "description": "تعرف على شفاط المطبخ بدون مدخنة، والفرق بين الطرد وإعادة التدوير، ومتطلبات فلتر الكربون وفتحات الهواء قبل شراء الجهاز.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "مقارنة أنواع شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-filters",
+        "text": "اختيار فلتر الشفاط"
+      },
+      {
+        "href": "/services/flat-hood",
+        "text": "تركيب شفاط مسطح"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "مراجعة تأسيس شفاط المطبخ"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "شفاط مطبخ بدون مدخنة",
+      "closeVariants": [],
+      "volume": 390,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.58878,
+      "bidHigh": 8.002623,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": null,
+    "implementation": "دليل جديد لفجوة مستقلة",
+    "secondaryMetrics": [
+      {
+        "keyword": "افضل شفاط مطبخ بدون مدخنة",
+        "volume": 210
+      },
+      {
+        "keyword": "شفاط مطبخ بفلتر",
+        "volume": 90
+      },
+      {
+        "keyword": "شفاط بلت ان بدون مدخنة",
+        "volume": 210
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-size",
+    "primary": "مقاس شفاط المطبخ",
+    "secondary": [
+      "شفاط مطبخ 60 سم",
+      "شفاط مطبخ 90 سم",
+      "ارتفاع شفاط المطبخ عن البوتاجاز",
+      "مقاسات شفاطات البلت ان"
+    ],
+    "title": "مقاس شفاط المطبخ: العرض والارتفاع وفتحة البلت إن",
+    "h1": "مقاس شفاط المطبخ: 60 أم 90 سم وما أبعاد التركيب؟",
+    "description": "راجع مقاس شفاط المطبخ وعرضه وفتحة البلت إن وارتفاعه عن البوتاجاز. تعرّف إلى القياسات المطلوبة قبل الشراء وقص وحدة المطبخ.",
+    "group": "home",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "اختيار نوع شفاط المطبخ"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/services/built-in-hood",
+        "text": "تركيب الشفاط المخفي داخل الوحدة"
+      },
+      {
+        "href": "/services/home-hood",
+        "text": "تأسيس وتركيب شفاط المطبخ"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "مقاس شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 880,
+      "competition": "MEDIUM",
+      "competitionIndex": 58,
+      "bidLow": 1.025629,
+      "bidHigh": 10.05286,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": null,
+    "implementation": "دليل جديد لفجوة مستقلة",
+    "secondaryMetrics": [
+      {
+        "keyword": "شفاط مطبخ 60 سم",
+        "volume": 20
+      },
+      {
+        "keyword": "شفاط مطبخ 90 سم",
+        "volume": 90
+      },
+      {
+        "keyword": "ارتفاع شفاط المطبخ عن البوتاجاز",
+        "volume": 20
+      },
+      {
+        "keyword": "مقاسات شفاطات البلت ان",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "path": "/blog/kitchen-hood-filters",
+    "primary": "فلتر شفاط مطبخ",
+    "secondary": [
+      "فلتر كربون للشفاط",
+      "فلتر كربون شفاط",
+      "كيفية تنظيف فلتر الشفاط الكربون"
+    ],
+    "title": "فلتر شفاط مطبخ: الدهون والكربون والتوافق والتنظيف",
+    "h1": "فلتر شفاط مطبخ: اختيار فلتر الدهون أو الكربون",
+    "description": "اعرف الفرق بين فلتر الدهون وفلتر الكربون للشفاط، وكيف تطابق القطعة مع الموديل وتحدد التنظيف أو الاستبدال دون إتلاف الفلتر.",
+    "group": "maintenance",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/ductless-kitchen-hood",
+        "text": "فهم وضع إعادة تدوير الهواء"
+      },
+      {
+        "href": "/blog/kitchen-hood-cleaning",
+        "text": "تنظيف شفاط المطبخ والفلاتر"
+      },
+      {
+        "href": "/services/maintenance",
+        "text": "فحص وصيانة شفاط المطبخ"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "فلتر شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 260,
+      "competition": "HIGH",
+      "competitionIndex": 79,
+      "bidLow": 1.709777,
+      "bidHigh": 7.127472,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.509Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": null,
+    "implementation": "دليل جديد لفجوة مستقلة",
+    "secondaryMetrics": [
+      {
+        "keyword": "فلتر كربون للشفاط",
+        "volume": 170
+      },
+      {
+        "keyword": "فلتر كربون شفاط",
+        "volume": 170
+      },
+      {
+        "keyword": "كيفية تنظيف فلتر الشفاط الكربون",
+        "volume": 90
+      }
+    ]
+  },
+  {
+    "path": "/blog/bathroom-fan-selection",
+    "primary": "شفاط حمام",
+    "secondary": [
+      "افضل شفاط حمام",
+      "مقاسات شفاط الحمام",
+      "شفاط حمام صامت",
+      "تهوية الحمام بدون شباك"
+    ],
+    "title": "شفاط حمام: اختيار المقاس والصوت ومسار التهوية",
+    "h1": "شفاط حمام: كيف تختار المقاس والنوع والصوت المناسب؟",
+    "description": "قارن شفاط الحمام الحائطي والسقفي ومروحة الدكت، وافهم المقاسات وبيانات الصوت ومسار الطرد قبل الشراء أو استبدال الجهاز.",
+    "group": "bathroom",
+    "intent": "informational",
+    "priority": "P1",
+    "related": [
+      {
+        "href": "/blog/bathroom-ventilation",
+        "text": "تأسيس شفاط سقف حمام قبل الجبس"
+      },
+      {
+        "href": "/services/bathroom-fans",
+        "text": "تركيب شفاط حمام"
+      },
+      {
+        "href": "/services/central-exhaust",
+        "text": "شبكة شفط مركزي للحمامات"
+      }
+    ],
+    "primaryMetrics": {
+      "keyword": "شفاط حمام",
+      "closeVariants": [],
+      "volume": 3600,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.572957,
+      "bidHigh": 3.258097,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "4400"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "4400"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "3600"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-11-20T19:29:32.510Z",
+      "geo": "2818",
+      "language": "1019",
+      "clusters": [
+        "kitchen-selection",
+        "bathroom"
+      ],
+      "evidence": "Keyword Studio / historical"
+    },
+    "beforeOwner": null,
+    "implementation": "دليل جديد لفجوة مستقلة",
+    "secondaryMetrics": [
+      {
+        "keyword": "افضل شفاط حمام",
+        "volume": 70
+      },
+      {
+        "keyword": "مقاسات شفاط الحمام",
+        "volume": 210
+      },
+      {
+        "keyword": "شفاط حمام صامت",
+        "volume": 10
+      },
+      {
+        "keyword": "تهوية الحمام بدون شباك",
+        "volume": 50
+      }
+    ]
+  }
+]

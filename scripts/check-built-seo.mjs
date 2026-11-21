@@ -50,6 +50,7 @@ for(const [route,page] of pages) {
 const keywordPlan = JSON.parse(await readFile(resolve('src/data/keyword-map.json'), 'utf8'));
 const normalized = value => value.normalize('NFKC').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/[ً-ٟ]/g, '').replace(/\s+/g, ' ').trim();
 const primaryOwners = new Map();
+const editorialGuides = JSON.parse(await readFile(resolve('src/data/selection-guides.json'), 'utf8'));
 for (const target of keywordPlan) {
  const page = pages.get(target.path);
  if (!page) { errors.push('Missing planned page ' + target.path); continue; }
@@ -73,6 +74,24 @@ for (const target of keywordPlan) {
   else faq.mainEntity.forEach((question, index) => { const details = visible[index]; if (question.name !== txt(details.childNodes.find(n => n.tagName === 'summary')) || question.acceptedAnswer?.text !== txt(details.childNodes.find(n => n.tagName === 'p'))) page.fail('FAQ schema text differs from visible content'); });
  }
  if (site && target.path.startsWith('/blog/') && !schemas.some(n => n['@type'] === 'Article' && n.headline === target.h1)) page.fail('Missing or mismatched Article schema');
+}
+// Ensure new content is actually visible, including answers nested in the data.
+for (const guide of editorialGuides) {
+ const route = `/blog/${guide.slug}`, page = pages.get(route);
+ if (!page) { errors.push('Missing editorial guide ' + route); continue; }
+ const article = page.nodes.find(n => n.tagName === 'article');
+ const visible = normalized(txt(article || {}));
+ for (const answer of [guide.summary, ...guide.sections.flatMap(s => [s.title, s.text, ...(s.bullets || []), ...(s.subsections || []).flatMap(sub => [sub.title, sub.text])]), ...(guide.faq || []).flatMap(q => [q.question, q.answer])]) {
+  if (answer && !visible.includes(normalized(answer))) page.fail('Editorial answer missing from rendered article');
+ }
+ if (page.nodes.filter(n => n.tagName === 'details').length !== guide.faq.length) page.fail('Editorial FAQ is incomplete');
+ for (const ref of guide.references) if (!page.nodes.some(n => n.tagName === 'a' && attr(n, 'href') === ref.href)) page.fail('Missing editorial reference');
+ const time = page.nodes.find(n => n.tagName === 'time');
+ if (attr(time || {}, 'datetime') !== guide.reviewedAt) page.fail('Incorrect editorial review date');
+ if (site) {
+  const articleSchema = page.nodes.filter(n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json').map(n => JSON.parse(txt(n))).find(s => s['@type'] === 'Article');
+  if (articleSchema?.dateModified !== guide.reviewedAt) page.fail('Article modification date differs from visible review date');
+ }
 }
 const sitemap=await readFile(join(root,'sitemap.xml'),'utf8');
 const robots=await readFile(join(root,'robots.txt'),'utf8');
