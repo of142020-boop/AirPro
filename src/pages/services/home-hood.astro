@@ -2,14 +2,14 @@
 import Layout from '../../layouts/Layout.astro';
 import seo from '../../data/home-hood-seo.json';
 import { getPageSeo } from '../../lib/seo';
+import { serviceArea } from '../../lib/business';
 const pageSeo = getPageSeo('/services/home-hood');
 const pageUrl = Astro.site ? new URL('/services/home-hood', Astro.site).href : undefined;
 const businessId = Astro.site ? new URL('/#business', Astro.site).href : undefined;
 const schema = pageUrl ? {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'LocalBusiness', '@id': businessId, name: 'إير برو | AirPro', url: Astro.site!.href, telephone: '+201101219418' },
-    { '@type': 'Service', '@id': `${pageUrl}#service`, name: 'تركيب شفاط مطبخ وتأسيس الدكت', serviceType: 'تأسيس وتركيب شفاط المطبخ', url: pageUrl, description: seo.description, provider: { '@id': businessId }, mainEntityOfPage: pageUrl },
+    { '@type': 'Service', '@id': `${pageUrl}#service`, name: 'تركيب شفاط مطبخ وتأسيس الدكت', serviceType: 'تأسيس وتركيب شفاط المطبخ', url: pageUrl, description: seo.description, provider: { '@id': businessId }, areaServed: serviceArea, mainEntityOfPage: pageUrl },
     { '@type': 'FAQPage', '@id': `${pageUrl}#faq`, url: pageUrl, mainEntity: seo.faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }
   ]
 } : undefined;

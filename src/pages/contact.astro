@@ -5,11 +5,11 @@ import services from '../data/services.json';
 <Layout title="حجز تركيب وصيانة الشفاطات | إير برو - 01101219418" description="تواصل مع إير برو على 01101219418 أو جهز طلبك لإرساله عبر واتساب. أرسل المنطقة وصور المكان ونوع الخدمة لتحديد المعاينة والتكلفة." >
   <div class="hero"><div class="content"><p class="eyebrow">إير برو | AirPro</p><h1>احجز معاينة أو استفسر عن الخدمة</h1><p>أرسل المنطقة ونوع الجهاز وصور الموقع. نراجع توافر الخدمة والموعد ونطاق العمل قبل الاتفاق.</p></div></div>
   <div class="content section">
-<div class="grid"><section class="card"><h2>تواصل مباشر</h2><p>الهاتف: <a href="tel:+201101219418" dir="ltr">01101219418</a></p><p><a href="https://wa.me/201101219418">مراسلتنا عبر واتساب</a></p><p>حدد منطقتك في الطلب لتأكيد التغطية وتكلفة الانتقال. الموعد النهائي يتأكد بالتواصل مع الفريق.</p><p>يمكن إرفاق صور المكان وموديل الجهاز داخل محادثة واتساب بعد فتحها.</p></section>
+<div class="grid"><section class="card"><h2>تواصل مباشر</h2><p>الهاتف: <a href="tel:+201101219418" dir="ltr">01101219418</a></p><p><a href="https://wa.me/201101219418">مراسلتنا عبر واتساب</a></p><p>نخدم جميع أنحاء مصر. حدد المحافظة والمدينة أو المنطقة لتنسيق موعد المعاينة وتكلفة الانتقال بحسب الموقع ونوع العمل. الموعد النهائي يتأكد بالتواصل مع الفريق.</p><p>يمكن إرفاق صور المكان وموديل الجهاز داخل محادثة واتساب بعد فتحها.</p></section>
 <section class="card"><h2>جهّز رسالة الحجز</h2><p id="form-help">هذا النموذج يفتح واتساب برسالة جاهزة؛ عليك مراجعتها والضغط على إرسال داخل واتساب. لا يرسل الطلب تلقائياً.</p>
 <form id="booking-form" action="https://wa.me/201101219418" method="get" aria-describedby="form-help">
 <div class="field"><label for="customer-name">الاسم</label><input id="customer-name" name="customer" autocomplete="name" maxlength="80" required /></div>
-<div class="field"><label for="customer-area">المنطقة</label><input id="customer-area" name="area" autocomplete="address-level2" maxlength="160" required /></div>
+<div class="field"><label for="customer-area">المحافظة والمدينة أو المنطقة</label><input id="customer-area" name="area" autocomplete="address-level2" maxlength="160" required /></div>
 <div class="field"><label for="service">الخدمة المطلوبة</label><select id="service" name="service">{services.map(service => <option>{service.title}</option>)}<option>استفسار آخر</option></select></div>
 <div class="field"><label for="request-details">تفاصيل إضافية (اختياري)</label><textarea id="request-details" name="details" rows="4" maxlength="2000"></textarea></div>
 <p>بالاستمرار ستنتقل إلى خدمة واتساب الخارجية. راجع <a href="/privacy">سياسة الخصوصية</a>.</p>

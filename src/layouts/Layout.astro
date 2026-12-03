@@ -1,13 +1,17 @@
 ---
 import '../styles/global.css';
 import { launchReady } from '../../config/launch.mjs';
+import { getBusinessSchema } from '../lib/business';
 interface Props { title: string; description: string; noindex?: boolean; }
 const { title, description, noindex = false } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const indexable = launchReady && !!canonical && !noindex;
 const nav = [['/', 'الرئيسية'], ['/services', 'الخدمات'], ['/blog', 'دليل التهوية'], ['/portfolio', 'أعمالنا'], ['/about', 'من نحن'], ['/contact', 'تواصل معنا']];
 const active = (href: string) => href === '/' ? Astro.url.pathname === '/' : Astro.url.pathname === href || Astro.url.pathname.startsWith(href + '/');
-const schema = canonical ? { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description, url: canonical, inLanguage: 'ar-EG' } : undefined;
+const schema = canonical && Astro.site ? { '@context': 'https://schema.org', '@graph': [
+  getBusinessSchema(Astro.site),
+  { '@type': 'WebPage', name: title, description, url: canonical, inLanguage: 'ar-EG', publisher: { '@id': new URL('/#business', Astro.site).href } },
+] } : undefined;
 ---
 <!doctype html>
 <html lang="ar" dir="rtl">
@@ -43,7 +47,7 @@ const schema = canonical ? { '@context': 'https://schema.org', '@type': 'WebPage
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <div class="content footer-grid">
-        <div><a class="brand" href="/">AirPro</a><p>خدمات تأسيس وتركيب الشفاطات وصيانة أنظمة التهوية. نوضح نطاق العمل والخامات المطلوبة قبل التنفيذ.</p></div>
+        <div><a class="brand" href="/">AirPro</a><p>خدمات تأسيس وتركيب الشفاطات وصيانة أنظمة التهوية في جميع أنحاء مصر. نوضح نطاق العمل والخامات المطلوبة قبل التنفيذ.</p></div>
         <div><h2>خدمات الشفاطات</h2><a href="/services/home-hood">تأسيس شفاط المطبخ</a><a href="/services/bathroom-fans">شفاطات الحمامات</a><a href="/services/restaurants-hood">هود ومداخن المطاعم</a><a href="/services/industrial-blowers">البلاورات والشفاطات الصناعية</a><a href="/services/exhaust-ducts">دكت الشفط والتهوية</a><a href="/services/maintenance">الصيانة والتنظيف</a></div>
         <div><h2>تواصل معنا</h2><a href="tel:+201101219418" dir="ltr">01101219418</a><a href="https://wa.me/201101219418">أرسل تفاصيل الطلب على واتساب</a><a href="/contact">الحجز والاستفسارات</a></div>
       </div>

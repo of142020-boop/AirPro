@@ -66,6 +66,17 @@ for (const target of keywordPlan) {
  for (const link of target.related) if (!page.nodes.some(n => n.tagName === 'a' && attr(n, 'href') === link.href)) page.fail('Missing planned internal link ' + link.href);
  if (target.path !== '/' && ![...pages.values()].some(other => other !== page && other.nodes.some(n => n.tagName === 'a' && attr(n, 'href')?.split('#')[0] === target.path))) page.fail('Planned page has no inbound internal link');
  const schemas = page.nodes.filter(n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json').flatMap(n => { try { const data = JSON.parse(txt(n)); return data['@graph'] || [data]; } catch { return []; } });
+ if (site) {
+  const businessId = new URL('/#business', site).href;
+  const business = schemas.filter(n => n['@id'] === businessId);
+  if (business.length !== 1 || business[0]['@type'] !== 'Organization' || business[0].telephone !== '+201101219418' || business[0].areaServed?.identifier !== 'EG') page.fail('Missing or inconsistent business identity and Egypt coverage');
+  const service = schemas.find(n => n['@type'] === 'Service');
+  if (service && (service.provider?.['@id'] !== businessId || service.areaServed?.identifier !== 'EG')) page.fail('Service provider or coverage differs from business');
+  const article = schemas.find(n => n['@type'] === 'Article');
+  if (article && article.publisher?.['@id'] !== businessId) page.fail('Article publisher differs from business');
+  const reviewDate = attr(page.nodes.find(n => n.tagName === 'time') || {}, 'datetime');
+  if (article && reviewDate && article.dateModified !== reviewDate) page.fail('Article modification date differs from visible review date');
+ }
  if (site && target.path.startsWith('/services/')) {
   if (!schemas.some(n => n['@type'] === 'Service')) page.fail('Missing Service schema');
   const faq = schemas.find(n => n['@type'] === 'FAQPage');
