@@ -61,7 +61,7 @@ const schema = canonical && Astro.site ? { '@context': 'https://schema.org', '@g
   <body>
     <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
     <header class="site-header">
-      <a href="/" class="brand" aria-label="إير برو، الصفحة الرئيسية">Air<span>Pro</span></a>
+      <a href="/" class="brand" aria-label="إير برو، الصفحة الرئيسية"><img src="/brand/airpro-logo.svg" alt="إير برو | AirPro للشفاطات والتهوية" width="260" height="76" fetchpriority="high" /></a>
       <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
         {nav.map(([href, label]) => <a href={href} aria-current={active(href) ? 'page' : undefined}>{label}</a>)}
       </nav>
@@ -73,7 +73,7 @@ const schema = canonical && Astro.site ? { '@context': 'https://schema.org', '@g
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <div class="content footer-grid">
-        <div><a class="brand" href="/">AirPro</a><p>خدمات تأسيس وتركيب الشفاطات وصيانة أنظمة التهوية في جميع أنحاء مصر. نوضح نطاق العمل والخامات المطلوبة قبل التنفيذ.</p><a href="/about">عن إير برو ومنهجية العمل</a></div>
+        <div><a class="brand" href="/" aria-label="إير برو، الصفحة الرئيسية"><img src="/brand/airpro-logo-light.svg" alt="إير برو | AirPro للشفاطات والتهوية" width="260" height="76" loading="lazy" /></a><p>خدمات تأسيس وتركيب الشفاطات وصيانة أنظمة التهوية في جميع أنحاء مصر. نوضح نطاق العمل والخامات المطلوبة قبل التنفيذ.</p><a href="/about">عن إير برو ومنهجية العمل</a></div>
         <div><h2>خدمات الشفاطات</h2><a href="/services/home-hood">تأسيس شفاط المطبخ</a><a href="/services/bathroom-fans">شفاطات الحمامات</a><a href="/services/restaurants-hood">هود ومداخن المطاعم</a><a href="/services/industrial-blowers">البلاورات والشفاطات الصناعية</a><a href="/services/exhaust-ducts">دكت الشفط والتهوية</a><a href="/services/maintenance">الصيانة والتنظيف</a></div>
         <div><h2>تواصل معنا</h2><a href="tel:+201031037094" dir="ltr">01031037094</a><a href="https://wa.me/201031037094">أرسل تفاصيل الطلب على واتساب</a><a href="/contact">الحجز والاستفسارات</a><a href="/blog">دليل الشفاطات والتهوية</a></div>
       </div>

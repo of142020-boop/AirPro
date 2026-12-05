@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AirPro">
-  <rect width="128" height="128" rx="28" fill="#172554"/>
-  <path d="M48 24h32v22l26 26v12H22V72l26-26V24Z" fill="#ffffff"/>
-  <rect x="22" y="78" width="84" height="8" rx="4" fill="#ea580c"/>
-  <path d="M44 106c0-7 6-11 6-18m14 18c0-7 6-11 6-18m14 18c0-7 6-11 6-18" fill="none" stroke="#fdba74" stroke-width="6" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 72 72"><title>AirPro — مروحة شفط داخل إطار دكت</title><rect x="4" y="4" width="64" height="64" rx="20" fill="#172554"/><path d="M52 13a27 27 0 0 1 11 23" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round"/><path id="blade" d="M35 32C26 29 21 25 24 19c4-7 17-3 18 4 1 4-2 7-4 10Z" fill="#fff"/><use href="#blade" transform="rotate(120 36 36)"/><use href="#blade" transform="rotate(240 36 36)"/><circle cx="36" cy="36" r="7" fill="#ea580c" stroke="#172554" stroke-width="3"/></svg>

@@ -92,6 +92,10 @@ textarea {
   color: var(--primary);
 }
 
+.brand { display: inline-flex; align-items: center; flex-shrink: 0; }
+.brand img { display: block; width: 166px; height: auto; }
+@media(max-width:480px) { .site-header .brand img { width: 125px; } }
+
 .site-nav {
   display: flex;
   gap: 20px;
