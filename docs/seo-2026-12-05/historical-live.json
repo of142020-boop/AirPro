@@ -1,0 +1,7647 @@
+{
+  "nextPageToken": null,
+  "rows": [
+    {
+      "keyword": "الفرق بين الشفاط الهرمي والمسطح",
+      "closeVariants": [],
+      "volume": 40,
+      "competition": "HIGH",
+      "competitionIndex": 83,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مقاس شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 880,
+      "competition": "MEDIUM",
+      "competitionIndex": 58,
+      "bidLow": 1.027489,
+      "bidHigh": 10.071091,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مقاسات شفاط الحمام",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "MEDIUM",
+      "competitionIndex": 59,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تهوية الحمام بدون شباك",
+      "closeVariants": [],
+      "volume": 50,
+      "competition": "LOW",
+      "competitionIndex": 3,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "افضل شفاط حمام",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "ماسورة شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 19,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "قطر ماسورة شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 50,
+      "competition": "LOW",
+      "competitionIndex": 8,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صوت شفاط المطبخ عالي",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف شفاط المطبخ من الدهون",
+      "closeVariants": [],
+      "volume": 30,
+      "competition": "LOW",
+      "competitionIndex": 11,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "كيفية تنظيف فلتر الشفاط الكربون",
+      "closeVariants": [],
+      "volume": 90,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "فلتر شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 260,
+      "competition": "HIGH",
+      "competitionIndex": 79,
+      "bidLow": 1.712878,
+      "bidHigh": 7.140397,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مركزي",
+      "closeVariants": [],
+      "volume": 590,
+      "competition": "MEDIUM",
+      "competitionIndex": 46,
+      "bidLow": 91.297548,
+      "bidHigh": 156.846338,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مركزي للمطبخ",
+      "closeVariants": [],
+      "volume": 260,
+      "competition": "HIGH",
+      "competitionIndex": 82,
+      "bidLow": 12.340928,
+      "bidHigh": 164.939551,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "320"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مركزي للحمامات",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "MEDIUM",
+      "competitionIndex": 49,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "عزل دكت التكييف",
+      "closeVariants": [],
+      "volume": 30,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "أنواع دكتات التكييف",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "دكت تكييف دائري",
+      "closeVariants": [],
+      "volume": 30,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "ارتفاع دكت التكييف",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "0"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف دكت التكييف المركزي",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف هود المطاعم",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "MEDIUM",
+      "competitionIndex": 39,
+      "bidLow": 11.514601,
+      "bidHigh": 41.924508,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "هود مطاعم",
+      "closeVariants": [],
+      "volume": 90,
+      "competition": "LOW",
+      "competitionIndex": 18,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مداخن مطاعم",
+      "closeVariants": [],
+      "volume": 50,
+      "competition": "LOW",
+      "competitionIndex": 19,
+      "bidLow": 27.531458,
+      "bidHigh": 44.272578,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاطات مطاعم",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "MEDIUM",
+      "competitionIndex": 65,
+      "bidLow": 33.967489,
+      "bidHigh": 177.29261,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط طرد مركزي",
+      "closeVariants": [],
+      "volume": 40,
+      "competition": "HIGH",
+      "competitionIndex": 76,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "اسعار دكت التكييف",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 29,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "دكت تكييف",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مطبخ بفلتر",
+      "closeVariants": [],
+      "volume": 90,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.103242,
+      "bidHigh": 7.567471,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مطبخ بدون مدخنة",
+      "closeVariants": [],
+      "volume": 390,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.589848,
+      "bidHigh": 8.017136,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "افضل شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 720,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.090895,
+      "bidHigh": 9.33254,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "590"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مطبخ 60 سم",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 4.59235,
+      "bidHigh": 22.713143,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مطبخ 90 سم",
+      "closeVariants": [],
+      "volume": 90,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.080381,
+      "bidHigh": 12.344702,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط المطبخ على الشباك",
+      "closeVariants": [],
+      "volume": 390,
+      "competition": "LOW",
+      "competitionIndex": 9,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "390"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "طريقة تركيب شفاط المطبخ بالصور",
+      "closeVariants": [],
+      "volume": 720,
+      "competition": "LOW",
+      "competitionIndex": 6,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط المطبخ بدون مدخنة",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "LOW",
+      "competitionIndex": 17,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاطات",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "أنظمة التهوية",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 1,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 260,
+      "competition": "LOW",
+      "competitionIndex": 16,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 90,
+      "competition": "LOW",
+      "competitionIndex": 14,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب مدخنة شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 170,
+      "competition": "LOW",
+      "competitionIndex": 23,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "فني تركيب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 3,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط بلت ان",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 20,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط مخفي",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط مسطح",
+      "closeVariants": [],
+      "volume": 40,
+      "competition": "LOW",
+      "competitionIndex": 2,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مسطح بدون مدخنة",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.552052,
+      "bidHigh": 9.575704,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "فلتر كربون للشفاط",
+      "closeVariants": [],
+      "volume": 170,
+      "competition": "MEDIUM",
+      "competitionIndex": 43,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط هرمي",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 24,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب الشفاط الهرمى",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 24,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط توشيبا",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط في الزجاج",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط حمام",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 21,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط سقف حمام",
+      "closeVariants": [],
+      "volume": 480,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.648725,
+      "bidHigh": 2.825286,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "590"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "480"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط صناعي",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 25,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط هواء صناعي",
+      "closeVariants": [],
+      "volume": 110,
+      "competition": "LOW",
+      "competitionIndex": 19,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاطات مصانع",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "LOW",
+      "competitionIndex": 28,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "هود مطابخ مطاعم",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "MEDIUM",
+      "competitionIndex": 49,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "دكت شفاط",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "MEDIUM",
+      "competitionIndex": 41,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب دكت شفاط",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "0"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "دكت صاج",
+      "closeVariants": [],
+      "volume": 30,
+      "competition": "LOW",
+      "competitionIndex": 9,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "دكت شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "MEDIUM",
+      "competitionIndex": 37,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب دكت تكييف",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صاج التكييف",
+      "closeVariants": [],
+      "volume": 50,
+      "competition": "LOW",
+      "competitionIndex": 1,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مجاري الهواء",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 8,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صيانة شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 10,
+      "bidLow": 14.389706,
+      "bidHigh": 34.300316,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تصليح شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 140,
+      "competition": "LOW",
+      "competitionIndex": 5,
+      "bidLow": 13.113284,
+      "bidHigh": 25.401481,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "110"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صيانة شفاطات مطابخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 10,
+      "bidLow": 14.389706,
+      "bidHigh": 34.300316,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شركة تنظيف هود المطاعم",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "MEDIUM",
+      "competitionIndex": 43,
+      "bidLow": 16.693295,
+      "bidHigh": 42.630816,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف مداخن المطاعم",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 13,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صيانة مداخن المطاعم",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "MEDIUM",
+      "competitionIndex": 36,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صيانة بلاور هواء",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تصليح بلاور هواء",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "طريقة تركيب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 4,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "40"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.516Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "بلاور شفط وطرد",
+      "closeVariants": [],
+      "volume": 1000,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.612439,
+      "bidHigh": 2.390826,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1300"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "1600"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "1300"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "1300"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط حمام سقف",
+      "closeVariants": [],
+      "volume": 320,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.092566,
+      "bidHigh": 3.635545,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "390"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "320"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مقاس دكت شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 29,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 70,
+      "competition": "LOW",
+      "competitionIndex": 1,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "50"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف شفاط المطبخ من الدهون والشحوم",
+      "closeVariants": [],
+      "volume": 170,
+      "competition": "LOW",
+      "competitionIndex": 12,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تنظيف فلتر شفاط المطبخ",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "0"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "طريقة تنظيف الشفاط",
+      "closeVariants": [],
+      "volume": 90,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "70"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "90"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 18100,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.600361,
+      "bidHigh": 7.158082,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "14800"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "14800"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "18100"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "14800"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "14800"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "18100"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "18100"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "22200"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "27100"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "22200"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "22200"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "18100"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط بلت ان",
+      "closeVariants": [],
+      "volume": 2900,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.105506,
+      "bidHigh": 9.898611,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "1900"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "3600"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط مسطح",
+      "closeVariants": [],
+      "volume": 1000,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.184656,
+      "bidHigh": 9.923898,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "1300"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط هرمي",
+      "closeVariants": [],
+      "volume": 880,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.249895,
+      "bidHigh": 10.438371,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "720"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "1000"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "880"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "افضل شفاط مطبخ بدون مدخنة",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 1.402425,
+      "bidHigh": 9.790131,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "260"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط بلت ان بدون مدخنة",
+      "closeVariants": [],
+      "volume": 210,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.580358,
+      "bidHigh": 8.741075,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "320"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط حمام",
+      "closeVariants": [],
+      "volume": 3600,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": 0.573996,
+      "bidHigh": 3.264006,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "2400"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "2900"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "4400"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "4400"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "3600"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "3600"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "ارتفاع شفاط المطبخ عن البوتاجاز",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 3,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط حمام صامت",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "HIGH",
+      "competitionIndex": 100,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط حمام بدون شباك",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط حمام بالريموت",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "رداد شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صمام عدم رجوع الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "رجوع روائح من الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "خرطوم شفاط مطبخ",
+      "closeVariants": [],
+      "volume": 170,
+      "competition": "MEDIUM",
+      "competitionIndex": 53,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "110"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "90"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "140"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط المطبخ لا يسحب",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "فلتر كربون شفاط",
+      "closeVariants": [],
+      "volume": 170,
+      "competition": "MEDIUM",
+      "competitionIndex": 43,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "140"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "170"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "260"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "210"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "170"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "اسعار تركيب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "سعر تركيب شفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "هواء تعويض المطاعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "حساب قدرة شفاط المطعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صيانة بلاور",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "بلاور طرد مركزي",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "دكت تهوية",
+      "closeVariants": [],
+      "volume": 10,
+      "competition": "LOW",
+      "competitionIndex": 0,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "10"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس شفاطات",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب بلاورات",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "خدمات الشفاطات والتهوية",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس الشفاطات والبلاورات",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب أنظمة التهوية",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس شفاط بلت ان",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "وحدة الشفاط المخفي",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط تحت الدولاب",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب مدخنة شفاط هرمي",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "غطاء مدخنة الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط توشيبا في الشباك",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مقاس فتحة شفاط توشيبا",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط توشيبا للمطبخ والحمام",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط شباك المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تركيب شفاط على شباك خشب",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس شفاط حمام",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "شفاط حمام مركزي",
+      "closeVariants": [],
+      "volume": 20,
+      "competition": "LOW",
+      "competitionIndex": 12,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [
+        {
+          "month": "NOVEMBER",
+          "year": "2025",
+          "monthlySearches": "0"
+        },
+        {
+          "month": "DECEMBER",
+          "year": "2025",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "JANUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "FEBRUARY",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MARCH",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "APRIL",
+          "year": "2026",
+          "monthlySearches": "10"
+        },
+        {
+          "month": "MAY",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JUNE",
+          "year": "2026",
+          "monthlySearches": "30"
+        },
+        {
+          "month": "JULY",
+          "year": "2026",
+          "monthlySearches": "40"
+        },
+        {
+          "month": "AUGUST",
+          "year": "2026",
+          "monthlySearches": "50"
+        },
+        {
+          "month": "SEPTEMBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        },
+        {
+          "month": "OCTOBER",
+          "year": "2026",
+          "monthlySearches": "20"
+        }
+      ],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس شفط مركزي",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "بلاور مطاعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تصنيع هود مطاعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "ضعف سحب الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "صيانة بلاورات",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "اهتزاز البلاور",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "ضعف سحب البلاور",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تجهيز تركيب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تأسيس فتحة شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "ضعف سحب شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "رجوع روائح الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "أعطال شفاط المطبخ",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "اختيار بلاور تهوية",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "حساب قدرة البلاور",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "قطر ماسورة الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مقاومة دكت الشفاط",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "تهوية المطاعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "هواء التعويض للمطاعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "اختيار هود المطعم",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    },
+    {
+      "keyword": "مقاسات شفاطات البلت ان",
+      "closeVariants": [],
+      "volume": null,
+      "competition": "UNSPECIFIED",
+      "competitionIndex": null,
+      "bidLow": null,
+      "bidHigh": null,
+      "monthly": [],
+      "currency": "EGP",
+      "source": "Google Ads",
+      "adsUpdatedAt": "2026-12-05T06:51:53.517Z",
+      "geo": "2818",
+      "language": "1019"
+    }
+  ],
+  "missingKeywords": [],
+  "metadata": {
+    "source": "Google Ads",
+    "fetchedAt": "2026-12-05T06:51:53.518Z",
+    "cached": false
+  }
+}

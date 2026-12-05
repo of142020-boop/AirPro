@@ -1,0 +1,616 @@
+{
+  "createdAt": "2026-12-05T06:54:59.638Z",
+  "country": "Egypt",
+  "language": "Arabic",
+  "network": "GOOGLE_SEARCH",
+  "period": "2025-11 through 2026-10",
+  "source": "Keyword Studio local API / Google Ads v26",
+  "items": [
+    {
+      "id": 1,
+      "priority": "P1",
+      "week": 1,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/kitchen-hood-size",
+      "keyword": "مقاس شفاط المطبخ",
+      "volume": 880,
+      "secondary": [
+        {
+          "keyword": "شفاط مطبخ 90 سم",
+          "volume": 90
+        },
+        {
+          "keyword": "شفاط مطبخ 60 سم",
+          "volume": 20
+        },
+        {
+          "keyword": "ارتفاع شفاط المطبخ عن البوتاجاز",
+          "volume": 20
+        }
+      ],
+      "currentPrimary": "مقاس شفاط المطبخ",
+      "outline": [
+        "جدول القياسات التي تؤخذ من المطبخ",
+        "الفرق بين عرض الواجهة وأبعاد القص",
+        "مثال مطبخ قائم مع خانات قياس دون تعميم أرقام"
+      ],
+      "boundary": "يبقى الارتفاع قسمًا هنا؛ لا ننشئ صفحة منفصلة حاليًا.",
+      "service": "/services/home-hood",
+      "links": [
+        "/services/home-hood",
+        "/blog/kitchen-hood-selection",
+        "/blog/exhaust-duct-sizing",
+        "/services/built-in-hood"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 2,
+      "priority": "P1",
+      "week": 1,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/how-to-install-kitchen-hood",
+      "keyword": "طريقة تركيب شفاط المطبخ بالصور",
+      "volume": 720,
+      "secondary": [
+        {
+          "keyword": "طريقة تركيب شفاط المطبخ",
+          "volume": 70
+        },
+        {
+          "keyword": "تركيب شفاط المطبخ بدون مدخنة",
+          "volume": 210
+        }
+      ],
+      "currentPrimary": "طريقة تركيب شفاط المطبخ",
+      "outline": [
+        "قائمة تجهيز قبل الزيارة",
+        "رسم مراحل التخطيط مع تعليقات واضحة",
+        "التفريق بين التجهيز وأعمال الكهرباء والتثبيت لدى المختص"
+      ],
+      "boundary": "الصيغة ذات 720 بحثًا فرصة موضوع فرعي داخل المسار الحالي؛ الصور كارتونية وليست تجربة تركيب موثقة.",
+      "service": "/services/home-hood",
+      "links": [
+        "/services/home-hood",
+        "/services/window-hood",
+        "/blog/exhaust-duct-sizing",
+        "/blog/kitchen-hood-size"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 3,
+      "priority": "P1",
+      "week": 2,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/kitchen-hood-selection",
+      "keyword": "افضل شفاط مطبخ",
+      "volume": 720,
+      "secondary": [
+        {
+          "keyword": "الفرق بين الشفاط الهرمي والمسطح",
+          "volume": 40
+        },
+        {
+          "keyword": "شفاط بلت ان",
+          "volume": 2900
+        }
+      ],
+      "currentPrimary": "افضل شفاط مطبخ",
+      "outline": [
+        "جدول اختيار حسب المسار والوحدة",
+        "نموذج مقارنة مواصفات موديلين من المصنع",
+        "تكلفة الملحقات والعناية دون أسعار مختلقة"
+      ],
+      "boundary": "لا صفحة جديدة لمقارنة الهرمي والمسطح؛ لا ترتيب ماركات غير مختبرة.",
+      "service": "/services/built-in-hood",
+      "links": [
+        "/services/built-in-hood",
+        "/blog/ductless-kitchen-hood",
+        "/blog/kitchen-hood-size",
+        "/services/home-hood",
+        "/services/pyramid-hood",
+        "/services/flat-hood",
+        "/blog/central-kitchen-exhaust"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 4,
+      "priority": "P1",
+      "week": 2,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/bathroom-fan-selection",
+      "keyword": "شفاط حمام",
+      "volume": 3600,
+      "secondary": [
+        {
+          "keyword": "مقاسات شفاط الحمام",
+          "volume": 210
+        },
+        {
+          "keyword": "افضل شفاط حمام",
+          "volume": 70
+        },
+        {
+          "keyword": "شفاط حمام صامت",
+          "volume": 10
+        }
+      ],
+      "currentPrimary": "شفاط حمام",
+      "outline": [
+        "واجهة الجهاز والجسم وفتحة القص",
+        "الحائطي والسقفي ومروحة الدكت",
+        "قائمة الصوت والتدفق والقياس"
+      ],
+      "boundary": "مقاسات وصمت الشفاط أقسام في هذا الدليل، وليست مقالات مكررة.",
+      "service": "/services/bathroom-fans",
+      "links": [
+        "/services/bathroom-fans",
+        "/blog/bathroom-ventilation",
+        "/services/central-exhaust",
+        "/services/toshiba-hoods"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 5,
+      "priority": "P1",
+      "week": 3,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/exhaust-duct-sizing",
+      "keyword": "خرطوم شفاط مطبخ",
+      "volume": 170,
+      "secondary": [
+        {
+          "keyword": "ماسورة شفاط المطبخ",
+          "volume": 70
+        },
+        {
+          "keyword": "قطر ماسورة شفاط المطبخ",
+          "volume": 50
+        }
+      ],
+      "currentPrimary": "مقاس دكت شفاط المطبخ",
+      "outline": [
+        "مقارنة المرن والمجرى الصلب حسب تعليمات الموديل",
+        "تصوير الانحناءات والانضغاط",
+        "ورقة وصف المسار قبل طلب الفحص"
+      ],
+      "boundary": "نبقي الكلمة الرئيسية الحالية ونضيف هذه العبارات كموضوعات؛ لا نفترض قطرًا واحدًا.",
+      "service": "/services/exhaust-ducts",
+      "links": [
+        "/services/exhaust-ducts",
+        "/services/home-hood",
+        "/services/ac-ducts"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 6,
+      "priority": "P1",
+      "week": 3,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/kitchen-hood-filters",
+      "keyword": "فلتر شفاط مطبخ",
+      "volume": 260,
+      "secondary": [
+        {
+          "keyword": "فلتر كربون شفاط",
+          "volume": 170
+        },
+        {
+          "keyword": "كيفية تنظيف فلتر الشفاط الكربون",
+          "volume": 90
+        }
+      ],
+      "currentPrimary": "فلتر شفاط مطبخ",
+      "outline": [
+        "شجرة تحديد نوع الفلتر",
+        "مطابقة رقم قطعة من دليل المصنع",
+        "متى ننظف أو نستبدل بحسب المنتج"
+      ],
+      "boundary": "التنظيف العام في دليله، وتوافق القطعة هنا؛ لا متجر قطع غيار وهمي.",
+      "service": "/services/maintenance",
+      "links": [
+        "/services/maintenance",
+        "/blog/ductless-kitchen-hood",
+        "/blog/kitchen-hood-cleaning"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 7,
+      "priority": "P1",
+      "week": 4,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/ductless-kitchen-hood",
+      "keyword": "شفاط مطبخ بدون مدخنة",
+      "volume": 390,
+      "secondary": [
+        {
+          "keyword": "شفاط مطبخ بفلتر",
+          "volume": 90
+        },
+        {
+          "keyword": "تركيب شفاط المطبخ بدون مدخنة",
+          "volume": 210
+        }
+      ],
+      "currentPrimary": "شفاط مطبخ بدون مدخنة",
+      "outline": [
+        "فحص توافق طقم إعادة التدوير",
+        "رسم رجوع الهواء وخلوص الوحدة",
+        "مشكلة الروائح مقابل مشكلة الرطوبة"
+      ],
+      "boundary": "قراءة بيانات الموديل لا تعني أن كل جهاز يقبل إعادة التدوير.",
+      "service": "/services/home-hood",
+      "links": [
+        "/services/home-hood",
+        "/blog/kitchen-hood-selection",
+        "/blog/kitchen-hood-filters",
+        "/services/flat-hood"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 8,
+      "priority": "P1",
+      "week": 4,
+      "type": "new",
+      "status": "implemented-validated",
+      "target": "/blog/central-kitchen-exhaust",
+      "keyword": "شفاط مركزي للمطبخ",
+      "volume": 260,
+      "secondary": [
+        {
+          "keyword": "شفاط مركزي",
+          "volume": 590
+        },
+        {
+          "keyword": "شفاط مركزي للحمامات",
+          "volume": 10
+        }
+      ],
+      "currentPrimary": "شفاط مركزي للمطبخ",
+      "outline": [
+        "الفرق بين الالتقاط وتحريك الهواء",
+        "المسار والصيانة والهواء البديل",
+        "قائمة مقارنة عروض النظام"
+      ],
+      "boundary": "الدليل يشرح الاختيار؛ صفحة الخدمة تبقى مالكة نية التأسيس والتنفيذ.",
+      "service": "/services/central-exhaust",
+      "links": [
+        "/services/central-exhaust",
+        "/blog/exhaust-duct-sizing",
+        "/blog/kitchen-hood-selection"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 9,
+      "priority": "P2",
+      "week": 5,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/bathroom-ventilation",
+      "keyword": "تهوية الحمام بدون شباك",
+      "volume": 50,
+      "secondary": [
+        {
+          "keyword": "شفاط سقف حمام",
+          "volume": 480
+        },
+        {
+          "keyword": "شفاط حمام بدون شباك",
+          "volume": null
+        }
+      ],
+      "currentPrimary": "شفاط سقف حمام",
+      "outline": [
+        "وجهة الطرد قبل إغلاق السقف",
+        "الهواء البديل وفتحة الصيانة",
+        "تمييز الرطوبة عن روائح الشبكة"
+      ],
+      "boundary": "لا إنشاء صفحة أخرى لحمام بدون شباك؛ استكمال الدليل الحالي.",
+      "service": "/services/bathroom-fans",
+      "links": [
+        "/services/bathroom-fans",
+        "/services/central-exhaust",
+        "/services/exhaust-ducts",
+        "/blog/bathroom-fan-selection"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 10,
+      "priority": "P2",
+      "week": 5,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/kitchen-hood-cleaning",
+      "keyword": "تنظيف شفاط المطبخ من الدهون والشحوم",
+      "volume": 170,
+      "secondary": [
+        {
+          "keyword": "تنظيف شفاط المطبخ",
+          "volume": 70
+        },
+        {
+          "keyword": "تنظيف شفاط المطبخ من الدهون",
+          "volume": 30
+        }
+      ],
+      "currentPrimary": "تنظيف شفاط المطبخ",
+      "outline": [
+        "تحديد الخامة قبل المنظف",
+        "ما يسمح به دليل الجهاز منزليًا",
+        "متى يصبح الطلب صيانة أو تنظيف مجرى تجاري"
+      ],
+      "boundary": "لا خلط عناية منزلية مع تنظيف مجرى دهون مطعم.",
+      "service": "/services/maintenance",
+      "links": [
+        "/services/maintenance",
+        "/blog/kitchen-hood-repairs",
+        "/services/restaurant-hood-cleaning",
+        "/blog/kitchen-hood-filters"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 11,
+      "priority": "P2",
+      "week": 6,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/kitchen-hood-repairs",
+      "keyword": "صوت شفاط المطبخ عالي",
+      "volume": 10,
+      "secondary": [
+        {
+          "keyword": "شفاط المطبخ لا يسحب",
+          "volume": null
+        },
+        {
+          "keyword": "رجوع روائح من الشفاط",
+          "volume": null
+        }
+      ],
+      "currentPrimary": "ضعف سحب شفاط المطبخ",
+      "outline": [
+        "جدول الأعراض والتوقيت",
+        "تمييز أثر تعديل المسار عن عطل الجهاز",
+        "طلب فحص دون فتح كهرباء"
+      ],
+      "boundary": "العبارات بدون حجم تبقى مفيدة للمستخدم ولا تصبح وعود زيارات.",
+      "service": "/services/maintenance",
+      "links": [
+        "/services/maintenance",
+        "/services/blower-maintenance",
+        "/blog/kitchen-hood-cleaning",
+        "/blog/kitchen-hood-filters"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 12,
+      "priority": "P2",
+      "week": 6,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/restaurant-ventilation",
+      "keyword": "هود مطاعم",
+      "volume": 90,
+      "secondary": [
+        {
+          "keyword": "هواء تعويض المطاعم",
+          "volume": null
+        },
+        {
+          "keyword": "حساب قدرة شفاط المطعم",
+          "volume": null
+        }
+      ],
+      "currentPrimary": "تهوية المطاعم",
+      "outline": [
+        "بيانات معدات الطهي المطلوبة للتصميم",
+        "علاقة الالتقاط والطرد والتعويض",
+        "قائمة تسليم الرسومات والمواصفات"
+      ],
+      "boundary": "هود مطاعم هنا موضوع توضيحي؛ الخدمة تستهدف التنفيذ. لا حاسبة سحب عامة غير موثقة.",
+      "service": "/services/restaurants-hood",
+      "links": [
+        "/services/restaurants-hood",
+        "/services/industrial-blowers",
+        "/services/restaurant-hood-cleaning"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 13,
+      "priority": "P2",
+      "week": 7,
+      "type": "new",
+      "status": "implemented-validated",
+      "target": "/blog/ac-duct-types",
+      "keyword": "أنواع دكتات التكييف",
+      "volume": 20,
+      "secondary": [
+        {
+          "keyword": "دكت تكييف دائري",
+          "volume": 30
+        },
+        {
+          "keyword": "دكت صاج",
+          "volume": 30
+        }
+      ],
+      "currentPrimary": "أنواع دكتات التكييف",
+      "outline": [
+        "فصل الخامة عن الشكل والعزل",
+        "مراجعة المسار والسقف والصيانة",
+        "قائمة مقارنة عروض كاملة"
+      ],
+      "boundary": "الدليل لا يستهدف طلب تركيب دكت تكييف الذي تملكه صفحة الخدمة.",
+      "service": "/services/ac-ducts",
+      "links": [
+        "/services/ac-ducts",
+        "/blog/ac-duct-insulation",
+        "/blog/exhaust-duct-sizing"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 14,
+      "priority": "P2",
+      "week": 7,
+      "type": "new",
+      "status": "implemented-validated",
+      "target": "/blog/ac-duct-insulation",
+      "keyword": "عزل دكت التكييف",
+      "volume": 30,
+      "secondary": [
+        {
+          "keyword": "عزل صاج التكييف",
+          "volume": null
+        }
+      ],
+      "currentPrimary": "عزل دكت التكييف",
+      "outline": [
+        "العزل مقابل إحكام الوصلات",
+        "تسجيل الرطوبة دون تشخيص قطعي",
+        "مواصفة المنتج وخطوات الاستلام"
+      ],
+      "boundary": "لا تعميم سماكة أو خامة؛ الدليل مستقل عن مقارنة أشكال الدكت.",
+      "service": "/services/ac-ducts",
+      "links": [
+        "/services/ac-ducts",
+        "/blog/ac-duct-types",
+        "/services/exhaust-ducts"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 15,
+      "priority": "P2",
+      "week": 8,
+      "type": "update",
+      "status": "planned",
+      "target": "/blog/blower-selection",
+      "keyword": "شفاط طرد مركزي",
+      "volume": 40,
+      "secondary": [
+        {
+          "keyword": "بلاور طرد مركزي",
+          "volume": null
+        },
+        {
+          "keyword": "بلاور شفط وطرد",
+          "volume": 1000
+        }
+      ],
+      "currentPrimary": "بلاور شفط وطرد",
+      "outline": [
+        "مثال قراءة منحنى مصنع عند توفره",
+        "هواء نظيف وعادم دهون وتطبيقات خاصة",
+        "ورقة بيانات اختيار دون قاعدة أحصنة ثابتة"
+      ],
+      "boundary": "لا نسوّق بلاور تنظيف يدوي كأنه مروحة شبكة.",
+      "service": "/services/industrial-blowers",
+      "links": [
+        "/services/industrial-blowers",
+        "/services/blower-maintenance",
+        "/services/central-exhaust"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 16,
+      "priority": "P2",
+      "week": 8,
+      "type": "service",
+      "status": "planned",
+      "target": "/services/window-hood",
+      "keyword": "تركيب شفاط المطبخ على الشباك",
+      "volume": 390,
+      "secondary": [],
+      "currentPrimary": "تركيب شفاط المطبخ على الشباك",
+      "outline": [
+        "التنسيق مع مختص الزجاج",
+        "أبعاد الفتحة والجسم والتثبيت",
+        "صور حقيقية لاحقًا بإذن العميل"
+      ],
+      "boundary": "تطوير صفحة الخدمة؛ لا مقال نسخة من الخدمة.",
+      "service": "/services/window-hood",
+      "links": [
+        "/services/window-hood",
+        "/services/toshiba-hoods",
+        "/services/home-hood",
+        "/blog/how-to-install-kitchen-hood"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 17,
+      "priority": "P2",
+      "week": 9,
+      "type": "service",
+      "status": "planned",
+      "target": "/services/restaurant-hood-cleaning",
+      "keyword": "تنظيف هود المطاعم",
+      "volume": 10,
+      "secondary": [],
+      "currentPrimary": "تنظيف هود المطاعم",
+      "outline": [
+        "تحديد حدود تنظيف الهود والمجرى والمروحة",
+        "الوصول وحماية المعدات وجدولة التوقف",
+        "نموذج نطاق عرض السعر"
+      ],
+      "boundary": "لا ادعاء شهادات تنظيف أو نتائج امتثال غير موثقة.",
+      "service": "/services/restaurant-hood-cleaning",
+      "links": [
+        "/services/restaurant-hood-cleaning",
+        "/services/restaurants-hood",
+        "/services/blower-maintenance",
+        "/services/exhaust-ducts",
+        "/blog/restaurant-ventilation"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    },
+    {
+      "id": 18,
+      "priority": "P2",
+      "week": 9,
+      "type": "service",
+      "status": "planned",
+      "target": "/services/ac-ducts",
+      "keyword": "دكت تكييف",
+      "volume": 140,
+      "secondary": [],
+      "currentPrimary": "دكت تكييف",
+      "outline": [
+        "روابط الأدلة الجديدة",
+        "بنود القياس والتصنيع والعزل",
+        "طلب معاينة ببيانات محددة"
+      ],
+      "boundary": "استيعاب الأسئلة التجارية دون إنشاء صفحات أسعار غير مؤكدة.",
+      "service": "/services/ac-ducts",
+      "links": [
+        "/services/ac-ducts",
+        "/services/exhaust-ducts",
+        "/services/central-exhaust",
+        "/blog/restaurant-ventilation",
+        "/blog/ac-duct-types",
+        "/blog/ac-duct-insulation"
+      ],
+      "success": "مراجعة الظهور والاستعلامات والنقرات والانتقال إلى الخدمة في Search Console أو تحليلات مصرح بها؛ لا هدف ترتيب أو زيارات مختلق."
+    }
+  ]
+}

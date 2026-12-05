@@ -448,6 +448,14 @@
       {
         "href": "/blog/restaurant-ventilation",
         "text": "تهوية المطاعم"
+      },
+      {
+        "href": "/blog/ac-duct-types",
+        "text": "أنواع دكتات التكييف"
+      },
+      {
+        "href": "/blog/ac-duct-insulation",
+        "text": "عزل دكت التكييف"
       }
     ]
   },
@@ -813,6 +821,10 @@
       {
         "href": "/services/flat-hood",
         "text": "تركيب شفاط مسطح أسفل الوحدة"
+      },
+      {
+        "href": "/blog/central-kitchen-exhaust",
+        "text": "شفاط مركزي للمطبخ"
       }
     ]
   },
@@ -943,6 +955,91 @@
       {
         "href": "/services/toshiba-hoods",
         "text": "تركيب شفاط توشيبا للحائط أو الشباك"
+      }
+    ]
+  },
+  {
+    "path": "/blog/central-kitchen-exhaust",
+    "primary": "شفاط مركزي للمطبخ",
+    "secondary": [
+      "شفاط مطبخ مركزي",
+      "الفرق بين الشفاط المركزي والعادي"
+    ],
+    "title": "شفاط مركزي للمطبخ: متى يناسبك وما الذي تراجعه؟",
+    "h1": "شفاط مركزي للمطبخ: الفرق عن الشفاط فوق البوتاجاز",
+    "description": "افهم الفرق بين مروحة الشفط المركزي والهود، وما تحتاج مراجعته في الدكت والصوت وهواء التعويض والصيانة قبل اختيار نظام للمطبخ.",
+    "group": "ventilation",
+    "intent": "informational",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/central-exhaust",
+        "text": "شفاط مركزي"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
+      },
+      {
+        "href": "/blog/kitchen-hood-selection",
+        "text": "افضل شفاط مطبخ"
+      }
+    ]
+  },
+  {
+    "path": "/blog/ac-duct-insulation",
+    "primary": "عزل دكت التكييف",
+    "secondary": [
+      "عزل صاج التكييف",
+      "تكثف دكت التكييف"
+    ],
+    "title": "عزل دكت التكييف: التكثف والخامات وبنود المعاينة",
+    "h1": "عزل دكت التكييف: ماذا تراجع قبل اختيار الخامة؟",
+    "description": "افهم وظيفة عزل دكت التكييف والفرق بينه وبين إحكام الوصلات، وما ترسله لمراجعة التكثف والخامة وحاجز البخار ونطاق عرض السعر.",
+    "group": "ducts",
+    "intent": "informational",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/ac-ducts",
+        "text": "دكت تكييف"
+      },
+      {
+        "href": "/blog/ac-duct-types",
+        "text": "أنواع دكتات التكييف"
+      },
+      {
+        "href": "/services/exhaust-ducts",
+        "text": "دكت شفاط"
+      }
+    ]
+  },
+  {
+    "path": "/blog/ac-duct-types",
+    "primary": "أنواع دكتات التكييف",
+    "secondary": [
+      "دكت تكييف دائري",
+      "دكت صاج",
+      "دكت تكييف"
+    ],
+    "title": "أنواع دكتات التكييف: ما الذي تقارنه قبل التنفيذ؟",
+    "h1": "أنواع دكتات التكييف: الخامة والشكل ومسار الهواء",
+    "description": "راجع الفرق بين خامة الدكت وشكله وعزله، وبيانات المقارنة بين عروض مجاري الهواء قبل اعتماد المسار أو إغلاق السقف.",
+    "group": "ducts",
+    "intent": "informational",
+    "priority": "P2",
+    "related": [
+      {
+        "href": "/services/ac-ducts",
+        "text": "دكت تكييف"
+      },
+      {
+        "href": "/blog/ac-duct-insulation",
+        "text": "عزل دكت التكييف"
+      },
+      {
+        "href": "/blog/exhaust-duct-sizing",
+        "text": "مقاس دكت شفاط المطبخ"
       }
     ]
   }
