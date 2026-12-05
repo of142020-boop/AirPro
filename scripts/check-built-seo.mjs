@@ -11,6 +11,8 @@ const errors = [];
 const titles = new Map(), descriptions = new Map();
 const attr = (node,key) => node.attrs?.find(item=>item.name===key)?.value;
 const txt = node => node.nodeName==='#text' ? node.value : (node.childNodes||[]).map(txt).join('');
+const faviconSvg = await readFile(join(root, 'favicon.svg'), 'utf8').catch(() => '');
+if (!faviconSvg || faviconSvg.includes('M50.4 78.5')) errors.push('Brand favicon.svg missing or still using default Astro icon');
 for (const file of files) {
  const html=await readFile(file,'utf8'); const nodes=[];
  function visit(node) { nodes.push(node); for(const child of node.childNodes||[]) visit(child); }
@@ -29,10 +31,22 @@ for (const file of files) {
  if(robots!==((launchReady&&site&&!excluded)?'index,follow':'noindex,follow')) fail('Incorrect robots mode');
  const canonical=nodes.filter(n=>n.tagName==='link'&&attr(n,'rel')==='canonical');
  if(site ? canonical.length!==1 || attr(canonical[0],'href')!==new URL(route==='/'?'/':route,site).href : canonical.length!==0) fail('Incorrect canonical');
+ const ogType=attr(nodes.find(n=>n.tagName==='meta'&&attr(n,'property')==='og:type')||{},'content');
+ const expectedOgType=route.startsWith('/blog/') ? 'article' : 'website';
+ if(ogType!==expectedOgType) fail(`Expected og:type=${expectedOgType}`);
+ if(site) {
+  const ogImg=attr(nodes.find(n=>n.tagName==='meta'&&attr(n,'property')==='og:image')||{},'content');
+  if(!ogImg||!ogImg.startsWith(site+'/')) fail('Missing or invalid og:image');
+  else {
+   const imgFile=resolve(root,'.'+new URL(ogImg).pathname);
+   try { if(!(await stat(imgFile)).isFile()) throw new Error(); } catch { fail(`Missing og:image asset ${ogImg}`); }
+  }
+ }
  for(const node of nodes.filter(n=>n.tagName==='script'&&attr(n,'type')==='application/ld+json')) { try {JSON.parse(txt(node));} catch {fail('Invalid JSON-LD');} }
- for(const image of nodes.filter(n=>n.tagName==='img')) if(!attr(image,'alt')) fail('Missing image alt');
- for(const node of nodes.filter(n=>n.tagName==='a')) {const href=attr(node,'href'); if(!href||href==='#') fail('Empty link'); if(href?.startsWith('tel:')&&href!=='tel:+201101219418') fail(`Unexpected phone ${href}`);}
- if(/images\.unsplash|tel:19418|تم إرسال رسالتك بنجاح/.test(html)) fail('Placeholder content or false submission claim');
+ for(const image of nodes.filter(n=>n.tagName==='img')) if(!attr(image,'alt')||!attr(image,'width')||!attr(image,'height')) fail('Missing image alt or dimensions');
+ if(!['/404','/portfolio','/privacy','/terms'].includes(route) && !nodes.some(n=>n.tagName==='img'&&attr(n,'src')?.startsWith('/images/egyptian-'))) fail('Missing Egyptian cartoon illustration');
+ for(const node of nodes.filter(n=>n.tagName==='a')) {const href=attr(node,'href'); if(!href||href==='#') fail('Empty link'); if(href?.startsWith('tel:')&&href!=='tel:+201031037094') fail(`Unexpected phone ${href}`); if(href?.includes('wa.me/')&&!href.startsWith('https://wa.me/201031037094')) fail(`Unexpected WhatsApp ${href}`);}
+ if(/images\.unsplash|tel:19418|1101219418|تم إرسال رسالتك بنجاح/.test(html)) fail('Placeholder content, outdated phone, or false submission claim');
  pages.set(route,{nodes,ids,html,fail});
 }
 for(const [route,page] of pages) {
@@ -50,6 +64,7 @@ for(const [route,page] of pages) {
 const keywordPlan = JSON.parse(await readFile(resolve('src/data/keyword-map.json'), 'utf8'));
 const normalized = value => value.normalize('NFKC').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/[ً-ٟ]/g, '').replace(/\s+/g, ' ').trim();
 const primaryOwners = new Map();
+const baseGuides = JSON.parse(await readFile(resolve('src/data/guides.json'), 'utf8'));
 const editorialGuides = JSON.parse(await readFile(resolve('src/data/selection-guides.json'), 'utf8'));
 for (const target of keywordPlan) {
  const page = pages.get(target.path);
@@ -69,11 +84,12 @@ for (const target of keywordPlan) {
  if (site) {
   const businessId = new URL('/#business', site).href;
   const business = schemas.filter(n => n['@id'] === businessId);
-  if (business.length !== 1 || business[0]['@type'] !== 'Organization' || business[0].telephone !== '+201101219418' || business[0].areaServed?.identifier !== 'EG') page.fail('Missing or inconsistent business identity and Egypt coverage');
+  if (business.length !== 1 || business[0]['@type'] !== 'Organization' || business[0].telephone !== '+201031037094' || business[0].areaServed?.identifier !== 'EG') page.fail('Missing or inconsistent business identity and Egypt coverage');
+  if (target.path !== '/' && !schemas.some(n => n['@type'] === 'BreadcrumbList' && n.itemListElement?.length >= 2)) page.fail('Missing BreadcrumbList schema');
   const service = schemas.find(n => n['@type'] === 'Service');
   if (service && (service.provider?.['@id'] !== businessId || service.areaServed?.identifier !== 'EG')) page.fail('Service provider or coverage differs from business');
   const article = schemas.find(n => n['@type'] === 'Article');
-  if (article && article.publisher?.['@id'] !== businessId) page.fail('Article publisher differs from business');
+  if (article && (article.publisher?.['@id'] !== businessId || article.author?.['@id'] !== businessId)) page.fail('Article publisher or author differs from business');
   const reviewDate = attr(page.nodes.find(n => n.tagName === 'time') || {}, 'datetime');
   if (article && reviewDate && article.dateModified !== reviewDate) page.fail('Article modification date differs from visible review date');
  }
@@ -86,8 +102,8 @@ for (const target of keywordPlan) {
  }
  if (site && target.path.startsWith('/blog/') && !schemas.some(n => n['@type'] === 'Article' && n.headline === target.h1)) page.fail('Missing or mismatched Article schema');
 }
-// Ensure new content is actually visible, including answers nested in the data.
-for (const guide of editorialGuides) {
+// Ensure guide content is actually visible, including answers nested in the data.
+for (const guide of [...baseGuides, ...editorialGuides]) {
  const route = `/blog/${guide.slug}`, page = pages.get(route);
  if (!page) { errors.push('Missing editorial guide ' + route); continue; }
  const article = page.nodes.find(n => n.tagName === 'article');
@@ -95,11 +111,11 @@ for (const guide of editorialGuides) {
  for (const answer of [guide.summary, ...guide.sections.flatMap(s => [s.title, s.text, ...(s.bullets || []), ...(s.subsections || []).flatMap(sub => [sub.title, sub.text])]), ...(guide.faq || []).flatMap(q => [q.question, q.answer])]) {
   if (answer && !visible.includes(normalized(answer))) page.fail('Editorial answer missing from rendered article');
  }
- if (page.nodes.filter(n => n.tagName === 'details').length !== guide.faq.length) page.fail('Editorial FAQ is incomplete');
+ if (guide.faq && page.nodes.filter(n => n.tagName === 'details').length !== guide.faq.length) page.fail('Editorial FAQ is incomplete');
  for (const ref of guide.references) if (!page.nodes.some(n => n.tagName === 'a' && attr(n, 'href') === ref.href)) page.fail('Missing editorial reference');
  const time = page.nodes.find(n => n.tagName === 'time');
- if (attr(time || {}, 'datetime') !== guide.reviewedAt) page.fail('Incorrect editorial review date');
- if (site) {
+ if (guide.reviewedAt && attr(time || {}, 'datetime') !== guide.reviewedAt) page.fail('Incorrect editorial review date');
+ if (site && guide.reviewedAt) {
   const articleSchema = page.nodes.filter(n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json').map(n => JSON.parse(txt(n))).find(s => s['@type'] === 'Article');
   if (articleSchema?.dateModified !== guide.reviewedAt) page.fail('Article modification date differs from visible review date');
  }
@@ -111,4 +127,4 @@ const expected=[...pages.keys()].filter(route=>!['/404','/portfolio'].includes(r
 if(launchReady&&site) {for(const route of expected) if(!locs.includes(new URL(route,site).href)) errors.push(`Missing sitemap URL ${route}`); if(locs.length!==expected.length) errors.push('Unexpected sitemap URL count'); if(!robots.includes(`Sitemap: ${site}/sitemap.xml`)) errors.push('Missing sitemap declaration');}
 else if(locs.length||robots.includes('Sitemap:')) errors.push('Draft must not advertise sitemap URLs');
 if(errors.length) {console.error(errors.join('\n'));process.exit(1);}
-console.log(`SEO checks passed: ${pages.size} pages; ${launchReady?'launch':'draft'} mode; local links, metadata, phones, fragments and sitemap valid.`);
+console.log(`SEO checks passed: ${pages.size} pages; ${launchReady?'launch':'draft'} mode; local links, metadata, phones, fragments, breadcrumbs, og:image and sitemap valid.`);

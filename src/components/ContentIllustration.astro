@@ -1,0 +1,21 @@
+---
+import illustrations from '../data/illustrations.json';
+interface Props { slug: keyof typeof illustrations | string; eager?: boolean; }
+const item = illustrations[Astro.props.slug as keyof typeof illustrations];
+---
+{item && (
+  <figure class="technical-figure">
+    <img
+      src={item.src}
+      srcset={`${item.src.replace('.webp', '-480.webp')} 480w, ${item.src.replace('.webp', '-800.webp')} 800w, ${item.src} 1200w`}
+      sizes="(max-width: 890px) calc(100vw - 40px), 850px"
+      alt={item.alt}
+      width="1200"
+      height="800"
+      loading={Astro.props.eager ? 'eager' : 'lazy'}
+      fetchpriority={Astro.props.eager ? 'high' : 'auto'}
+      decoding="async"
+    />
+    <figcaption>{item.caption}</figcaption>
+  </figure>
+)}

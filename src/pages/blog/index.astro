@@ -1,19 +1,112 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import pages from '../../data/keyword-map.json';
-const guides = pages.filter(page => page.path.startsWith('/blog/'));
+import Layout from "../../layouts/Layout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import ContentIllustration from "../../components/ContentIllustration.astro";
+import illustrations from "../../data/illustrations.json";
+import pages from "../../data/keyword-map.json";
+const illustration = illustrations.blog;
+const guides = pages.filter((page) => page.path.startsWith("/blog/"));
 const topics = [
-  { id: 'choosing', title: 'اختيار شفاط المطبخ قبل الشراء', text: 'ابدأ بالنوع ونظام الطرد والمقاس قبل اعتماد الجهاز أو قص الوحدة.', slugs: ['kitchen-hood-selection', 'ductless-kitchen-hood', 'kitchen-hood-size'] },
-  { id: 'installation', title: 'التأسيس ومسار الدكت', text: 'راجع الأبعاد والفتحات والمسار قبل إغلاق التشطيبات.', slugs: ['how-to-install-kitchen-hood', 'exhaust-duct-sizing'] },
-  { id: 'bathroom', title: 'اختيار شفاط الحمام وتأسيسه', text: 'فرّق بين قرار اختيار المروحة وتجهيز المسار فوق السقف.', slugs: ['bathroom-fan-selection', 'bathroom-ventilation'] },
-  { id: 'care', title: 'الفلاتر والتنظيف وتشخيص الأعطال', text: 'حدد وظيفة الجزء وسبب المشكلة قبل التنظيف أو شراء بديل.', slugs: ['kitchen-hood-filters', 'kitchen-hood-cleaning', 'kitchen-hood-repairs'] },
-  { id: 'commercial', title: 'المطاعم والبلاورات وشبكات التهوية', text: 'افهم علاقة معدات الطهي والمروحة والدكت وهواء التعويض.', slugs: ['restaurant-ventilation', 'blower-selection'] }
+  {
+    id: "choosing",
+    title: "اختيار شفاط المطبخ قبل الشراء",
+    text: "ابدأ بالنوع ونظام الطرد والمقاس قبل اعتماد الجهاز أو قص الوحدة.",
+    slugs: [
+      "kitchen-hood-selection",
+      "ductless-kitchen-hood",
+      "kitchen-hood-size",
+    ],
+  },
+  {
+    id: "installation",
+    title: "التأسيس ومسار الدكت",
+    text: "راجع الأبعاد والفتحات والمسار قبل إغلاق التشطيبات.",
+    slugs: ["how-to-install-kitchen-hood", "exhaust-duct-sizing"],
+  },
+  {
+    id: "bathroom",
+    title: "اختيار شفاط الحمام وتأسيسه",
+    text: "فرّق بين قرار اختيار المروحة وتجهيز المسار فوق السقف.",
+    slugs: ["bathroom-fan-selection", "bathroom-ventilation"],
+  },
+  {
+    id: "care",
+    title: "الفلاتر والتنظيف وتشخيص الأعطال",
+    text: "حدد وظيفة الجزء وسبب المشكلة قبل التنظيف أو شراء بديل.",
+    slugs: [
+      "kitchen-hood-filters",
+      "kitchen-hood-cleaning",
+      "kitchen-hood-repairs",
+    ],
+  },
+  {
+    id: "commercial",
+    title: "المطاعم والبلاورات وشبكات التهوية",
+    text: "افهم علاقة معدات الطهي والمروحة والدكت وهواء التعويض.",
+    slugs: ["restaurant-ventilation", "blower-selection"],
+  },
 ];
 ---
-<Layout title="دليل الشفاطات والبلاورات والدكت والتهوية | إير برو" description="أدلة اختيار الشفاط والبلاور، وتأسيس دكت المطابخ والحمامات وتهوية المطاعم، وفهم الصيانة وتنظيف الفلاتر قبل طلب الخدمة.">
-<div class="hero"><div class="content"><p class="eyebrow">فهم الاختيار وتجهيز الطلب | إير برو</p><h1>دليل الشفاطات والبلاورات والدكت والتهوية</h1><p>ابدأ بالسؤال الذي يخص مكانك، ثم راجع الخدمة المرتبطة به. الأدلة تشرح المبادئ والتجهيزات، وتُراجع تفاصيل التنفيذ من تعليمات الجهاز ومتطلبات المشروع.</p></div></div>
-<div class="content section">
-<nav class="topic-groups" aria-label="موضوعات الأدلة">{topics.map(topic => <a href={`#${topic.id}`}>{topic.title}</a>)}</nav>
-{topics.map(topic => <section class="service-group" id={topic.id}><h2>{topic.title}</h2><p>{topic.text}</p><div class="grid">{guides.filter(guide => topic.slugs.includes(guide.path.split('/').pop()!)).map(guide => <article class="card"><h3><a href={guide.path}>{guide.h1}</a></h3><p>{guide.description}</p><a href={guide.path}>اقرأ الدليل</a></article>)}</div></section>)}
-<aside class="note section"><h2>هل لديك صور وموديل أو مخطط؟</h2><p>راجع <a href="/services">خدمات التأسيس والتركيب والصيانة</a> لتحديد نطاق طلبك، ثم أرسل البيانات لمراجعة المعاينة.</p><a class="btn btn-primary" href="/contact">جهّز طلبك</a></aside></div>
+
+<Layout
+  title="دليل الشفاطات والبلاورات والدكت والتهوية | إير برو"
+  description="أدلة اختيار الشفاط والبلاور، وتأسيس دكت المطابخ والحمامات وتهوية المطاعم، وفهم الصيانة وتنظيف الفلاتر قبل طلب الخدمة."
+  image={illustration.src}
+  imageAlt={illustration.alt}
+>
+  <div class="hero">
+    <div class="content">
+      <Breadcrumbs
+        items={[
+          { label: "الرئيسية", href: "/" },
+          { label: "دليل الشفاطات والتهوية" },
+        ]}
+      />
+      <p class="eyebrow">فهم الاختيار وتجهيز الطلب | إير برو</p>
+      <h1>دليل الشفاطات والبلاورات والدكت والتهوية</h1>
+      <p>
+        ابدأ بالسؤال الذي يخص مكانك، ثم راجع الخدمة المرتبطة به. الأدلة تشرح
+        المبادئ والتجهيزات، وتُراجع تفاصيل التنفيذ من تعليمات الجهاز ومتطلبات
+        المشروع.
+      </p>
+    </div>
+  </div>
+  <div class="content section">
+    <ContentIllustration slug="blog" />
+    <nav class="topic-groups" aria-label="موضوعات الأدلة">
+      {topics.map((topic) => (
+        <a href={`#${topic.id}`}>{topic.title}</a>
+      ))}
+    </nav>
+    {topics.map((topic) => (
+      <section class="service-group" id={topic.id}>
+        <h2>{topic.title}</h2>
+        <p>{topic.text}</p>
+        <div class="grid">
+          {guides
+            .filter((guide) =>
+              topic.slugs.includes(guide.path.split("/").pop()!),
+            )
+            .map((guide) => (
+              <article class="card">
+                <h3>
+                  <a href={guide.path}>{guide.h1}</a>
+                </h3>
+                <p>{guide.description}</p>
+              </article>
+            ))}
+        </div>
+      </section>
+    ))}
+    <aside class="note section">
+      <h2>هل لديك صور وموديل أو مخطط؟</h2>
+      <p>
+        راجع <a href="/services">خدمات التأسيس والتركيب والصيانة</a> لتحديد نطاق
+        طلبك، ثم أرسل البيانات لمراجعة المعاينة.
+      </p>
+      <a class="btn btn-primary" href="/contact">
+        جهّز طلبك
+      </a>
+    </aside>
+  </div>
 </Layout>

@@ -1,46 +1,23 @@
-# Astro Starter Kit: Basics
+# موقع إير برو | AirPro
 
-```sh
-npm create astro@latest -- --template basics
+موقع عربي ثابت مبني بإطار **Astro 4** لعرض خدمات تأسيس وتركيب وصيانة الشفاطات والبلاورات وهود المطاعم وشبكات الدكت والتهوية في جميع أنحاء مصر (`https://airpro-eg.com`).
+
+## الأوامر الأساسية
+
+```powershell
+npm install
+npm run dev
+npm run build
+npm run seo:check
+npx astro check
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+- يعمل البناء المحلي افتراضيًا في وضع المسودة (`noindex,follow` وخريطة موقع فارغة).
+- لتفعيل وضع الإطلاق في بيئة الإنتاج فقط، يُضبط `SITE_URL=https://airpro-eg.com` و`SITE_LAUNCH_READY=true` قبل البناء.
+- يفحص الأمر `npm run seo:check` مخرجات `dist/` بعد البناء (العناوين والأوصاف، تفرد `H1`، خريطة الكلمات المفتاحية، الروابط الداخلية، السكيما، `og:image`، والأيقونات وخريطة الموقع).
 
-## 🚀 Project Structure
+## المراجع الداخلية
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- إرشادات البنية والسيو والمحتوى: `AGENTS.md`
+- قائمة تجهيز ومعايير الإطلاق: `docs/launch-checklist.md`

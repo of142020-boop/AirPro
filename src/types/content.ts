@@ -12,6 +12,7 @@ export interface Comparison {
 export interface ServiceContent {
   slug: string;
   title: string;
+  shortTitle?: string;
   description: string;
   sections: ContentSection[];
   faq: { question: string; answer: string }[];
@@ -21,6 +22,7 @@ export interface ServiceContent {
 export interface GuideContent {
   summary?: string;
   reviewedAt?: string;
+  shortTitle?: string;
   faq?: { question: string; answer: string }[];
   illustration?: { src: string; alt: string; caption: string; width: number; height: number };
   slug: string;

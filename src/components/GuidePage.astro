@@ -1,7 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import ContentIllustration from './ContentIllustration.astro';
 import ArticleSchema from './ArticleSchema.astro';
 import ComparisonTable from './ComparisonTable.astro';
+import illustrations from '../data/illustrations.json';
 import guideData from '../data/guides.json';
 import selectionGuides from '../data/selection-guides.json';
 import { getPageSeo } from '../lib/seo';
@@ -11,19 +14,24 @@ const guides: GuideContent[] = [...guideData, ...selectionGuides];
 const guide = guides.find(item => item.slug === Astro.props.slug);
 if (!guide) throw new Error('Unknown guide');
 const seo = getPageSeo(`/blog/${guide.slug}`);
+const illustration = illustrations[guide.slug as keyof typeof illustrations];
+const shortLabel = guide.shortTitle || seo.primary.replace(/^افضل /, 'أفضل ');
+const formattedDate = guide.reviewedAt
+  ? new Intl.DateTimeFormat('ar-EG', { dateStyle: 'long', timeZone: 'Africa/Cairo', numberingSystem: 'latn' }).format(new Date(guide.reviewedAt + 'T12:00:00Z'))
+  : undefined;
 ---
-<Layout title={seo.title} description={seo.description}>
-<ArticleSchema path={seo.path} modifiedAt={guide.reviewedAt} />
-<div class="hero"><div class="content"><nav class="breadcrumbs" aria-label="مسار الصفحة"><a href="/">الرئيسية</a><span>›</span><a href="/blog">دليل الشفاطات والتهوية</a></nav><p class="eyebrow">دليل التجهيز والاختيار | إير برو</p><h1>{seo.h1}</h1><p>{guide.lead}</p></div></div>
+<Layout title={seo.title} description={seo.description} ogType="article" image={illustration?.src} imageAlt={illustration?.alt}>
+<ArticleSchema path={seo.path} modifiedAt={guide.reviewedAt} image={illustration?.src} />
+<div class="hero"><div class="content"><Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'دليل الشفاطات والتهوية', href: '/blog' }, { label: shortLabel }]} /><p class="eyebrow">دليل التجهيز والاختيار | إير برو</p><h1>{seo.h1}</h1><p>{guide.lead}</p></div></div>
 <article class="content prose section">
-{guide.reviewedAt && <p class="content-review">مراجعة المحتوى: <time datetime={guide.reviewedAt}>{new Intl.DateTimeFormat('ar-EG', { dateStyle: 'long', timeZone: 'Africa/Cairo' }).format(new Date(guide.reviewedAt + 'T12:00:00Z'))}</time></p>}
+{guide.reviewedAt && <p class="content-review">مراجعة المحتوى: <time datetime={guide.reviewedAt}>{formattedDate}</time></p>}
 {guide.summary && <aside class="note" aria-label="الإجابة المختصرة"><h2>الإجابة المختصرة</h2><p>{guide.summary}</p></aside>}
-{guide.illustration && <figure class="technical-figure"><img src={guide.illustration.src} alt={guide.illustration.alt} width={guide.illustration.width} height={guide.illustration.height} loading="lazy" decoding="async" /><figcaption>{guide.illustration.caption}</figcaption></figure>}
-<nav class="toc" aria-label="محتويات الدليل">{guide.sections.map((section,index) => <a href={`#section-${index}`}>{section.title}</a>)}</nav>
+<ContentIllustration slug={guide.slug} />
+<nav class="toc" aria-label="محتويات الدليل">{guide.sections.map((section,index) => <a href={`#section-${index}`}>{section.title}</a>)}{guide.comparison && <a href="#comparison">جدول المقارنة</a>}{!!guide.faq?.length && <a href="#questions">أسئلة شائعة</a>}<a href="#next-steps">الخطوة التالية</a><a href="#references">المراجع الفنية</a></nav>
 {guide.sections.map((section,index) => <section id={`section-${index}`}><h2>{section.title}</h2><p>{section.text}</p>{section.subsections?.map(subsection => <><h3>{subsection.title}</h3><p>{subsection.text}</p></>)}{!!section.bullets?.length && <ul>{section.bullets.map(text => <li>{text}</li>)}</ul>}</section>)}
-{guide.comparison && <section><h2>مقارنة تساعدك على مراجعة الاختيار</h2><ComparisonTable comparison={guide.comparison} /></section>}
-{!!guide.faq?.length && <section><h2>أسئلة شائعة قبل اتخاذ القرار</h2>{guide.faq.map(item => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</section>}
-<section><h2>خطوتك التالية حسب حالة الموقع</h2><p>إذا كانت البيانات متاحة، راجع الخدمة أو الدليل المرتبط بطلبك:</p><ul>{seo.related.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul><div class="note"><p>جهز صور المكان والمنطقة وموديل الجهاز أو مخطط الشبكة، ثم اطلب مراجعة نطاق العمل وما يحتاج معاينة.</p><a class="btn btn-primary" href="/contact">جهّز طلب المعاينة</a></div></section>
-<section><h2>مراجع فنية للمراجعة</h2><p>المراجع توضح المبادئ؛ تعليمات المعدة ومتطلبات الموقع والتصميم هي المرجع الخاص بالتنفيذ. ذكر المصنع لا يعني وكالة أو اعتماداً.</p><ul>{guide.references.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul></section>
+{guide.comparison && <section id="comparison"><h2>مقارنة تساعدك على مراجعة الاختيار</h2><ComparisonTable comparison={guide.comparison} /></section>}
+{!!guide.faq?.length && <section id="questions"><h2>أسئلة شائعة قبل اتخاذ القرار</h2>{guide.faq.map(item => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</section>}
+<section id="next-steps"><h2>خطوتك التالية حسب حالة الموقع</h2><p>راجع الخدمة أو الدليل المرتبط بمرحلة مشروعك:</p><ul>{seo.related.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul><div class="note"><p>جهّز صور المكان والمنطقة ورقم الموديل أو مخطط الشبكة لمراجعة نطاق العمل وما يحتاج معاينة.</p><a class="btn btn-primary" href="/contact">جهّز طلب المعاينة</a></div></section>
+<section id="references"><h2>مراجع فنية للمراجعة</h2><p>توضح هذه المراجع المبادئ العامة؛ وتظل تعليمات المعدة ومتطلبات الموقع والتصميم الهندسي المرجع الخاص بالتنفيذ. ذكر المصنّع لا يعني وكالة أو اعتمادًا.</p><ul>{guide.references.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul></section>
 </article>
 </Layout>

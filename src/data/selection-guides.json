@@ -115,8 +115,8 @@
     ],
     "references": [
       {
-        "href": "https://broan-nutone.com/en-us/home/learn/kitchen-ventilation-buying-guide",
-        "text": "Broan-NuTone: عناصر مقارنة شفاط المطبخ"
+        "href": "https://www.energystar.gov/products/ventilation_fans",
+        "text": "ENERGY STAR: عناصر مقارنة مراوح وشفاطات التهوية المنزلية (التدفق والصوت)"
       },
       {
         "href": "https://www.bosch-home.co.uk/products/cooking-baking/cooker-hoods/buying-guide",
@@ -479,12 +479,12 @@
     ],
     "references": [
       {
-        "href": "https://broan-nutone.com/en-us/exhaust-ventilation-buying-guide",
-        "text": "Broan-NuTone: عناصر اختيار مروحة الحمام وقراءة الصوت والخصائص"
+        "href": "https://www.energystar.gov/products/ventilation_fans",
+        "text": "ENERGY STAR: معايير مقارنة مراوح تهوية الحمامات وقراءة بيانات الصوت والتدفق"
       },
       {
-        "href": "https://broan-nutone.com/en-ca/home/learn/exhaust-fan-buying-guide",
-        "text": "Broan-NuTone: مطابقة الاستبدال والتثبيت ومسار المروحة"
+        "href": "https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans",
+        "text": "PNNL: إرشادات مراوح طرد الحمامات ومسار الهواء وتنسيق الاستبدال"
       }
     ]
   }

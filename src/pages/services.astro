@@ -1,15 +1,20 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ContentIllustration from '../components/ContentIllustration.astro';
+import illustrations from '../data/illustrations.json';
 import services from '../data/services.json';
 import { getPageSeo, serviceGroups } from '../lib/seo';
 const seo = getPageSeo('/services');
+const illustration = illustrations.services;
 ---
-<Layout title={seo.title} description={seo.description}>
-<div class="hero"><div class="content"><p class="eyebrow">التأسيس والتركيب والصيانة | إير برو</p><h1>{seo.h1}</h1><p>حدد استخدام المكان أولاً، ثم اختر خدمة الجهاز أو الشبكة. تختلف متطلبات شفاط المنزل عن مجرى دهون المطعم أو بلاور التهوية الصناعية.</p><div class="actions"><a class="btn btn-primary" href="/contact">أرسل بيانات مشروعك</a><a class="btn btn-secondary" href="tel:+201101219418">اتصل: 01101219418</a></div></div></div>
+<Layout title={seo.title} description={seo.description} image={illustration.src} imageAlt={illustration.alt}>
+<div class="hero"><div class="content"><Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'الخدمات' }]} /><p class="eyebrow">التأسيس والتركيب والصيانة | إير برو</p><h1>{seo.h1}</h1><p>حدد استخدام المكان أولًا، ثم اختر خدمة الجهاز أو الشبكة. تختلف متطلبات شفاط المنزل عن مجرى دهون المطعم أو بلاور التهوية الصناعية.</p><div class="actions"><a class="btn btn-primary" href="/contact">أرسل بيانات مشروعك</a><a class="btn btn-secondary" href="tel:+201031037094">اتصل: 01031037094</a></div></div></div>
 <div class="content section">
+<ContentIllustration slug="services" />
 <nav class="topic-groups" aria-label="مجموعات الخدمات">{serviceGroups.map(group => <a href={`#${group.id}`}>{group.title}</a>)}</nav>
-{serviceGroups.map(group => <section class="service-group" id={group.id}><h2>{group.title}</h2><p>{group.text}</p><div class="grid">{services.filter(service => getPageSeo(`/services/${service.slug}`).group === group.id).map(service => <article class="card"><h3><a href={`/services/${service.slug}`}>{service.title}</a></h3><p>{service.description}</p><a href={`/services/${service.slug}`}>راجع التجهيزات ونطاق العمل</a></article>)}</div></section>)}
-<section class="prose section"><h2>تأسيس الشفاطات والبلاورات أم صيانة جهاز قائم؟</h2><p>عند تركيب أنظمة التهوية أو التأسيس الجديد نحتاج مخطط المسارات والاستخدام وبيانات الأجهزة قبل إغلاق التشطيبات. أما عطل جهاز قائم فيبدأ بوصف الأعراض وصورة لوحة البيانات وحالة المسار. لا تعالج ضعف السحب بشراء مروحة أكبر قبل معرفة سبب المشكلة.</p><p>للمراجعة قبل التواصل، تصفح <a href="/blog">دليل الشفاطات والتهوية والبلاورات</a>، أو أرسل بياناتك لتحديد نوع الزيارة المناسب.</p></section>
-<aside class="note"><h2>لم تجد اسم خدمتك؟</h2><p>أرسل الاستخدام وصور المكان وبيانات الجهاز والمنطقة. نراجع الطلب ونوضح إمكانية التنفيذ وما يحتاج مختصاً أو معاينة قبل تقديم العرض.</p><a class="btn btn-primary" href="https://wa.me/201101219418">اشرح طلبك على واتساب</a></aside>
+{serviceGroups.map(group => <section class="service-group" id={group.id}><h2>{group.title}</h2><p>{group.text}</p><div class="grid">{services.filter(service => getPageSeo(`/services/${service.slug}`).group === group.id).map(service => <article class="card"><h3><a href={`/services/${service.slug}`}>{service.title}</a></h3><p>{service.description}</p></article>)}</div></section>)}
+<section class="prose section"><h2>تأسيس الشفاطات والبلاورات أم صيانة جهاز قائم؟</h2><p>عند تركيب أنظمة التهوية أو التأسيس الجديد نحتاج مخطط المسارات والاستخدام وبيانات الأجهزة قبل إغلاق التشطيبات. أما عطل جهاز قائم فيبدأ بوصف الأعراض وصورة لوحة البيانات وحالة المسار. لا تعالج ضعف السحب بشراء مروحة أكبر قبل معرفة سبب المشكلة.</p><p>للمراجعة قبل التواصل، تصفح <a href="/blog">دليل الشفاطات والتهوية والبلاورات</a>، أو راجع <a href="/about">طريقة الاتفاق والتسليم في إير برو</a>.</p></section>
+<aside class="note"><h2>لم تجد اسم خدمتك؟</h2><p>أرسل الاستخدام وصور المكان وبيانات الجهاز والمنطقة. نراجع الطلب ونوضح إمكانية التنفيذ وما يحتاج مختصًا أو معاينة قبل تقديم العرض.</p><a class="btn btn-primary" href="https://wa.me/201031037094">اشرح طلبك على واتساب</a></aside>
 </div>
 </Layout>
