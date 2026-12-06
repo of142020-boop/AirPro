@@ -31,6 +31,7 @@ const schema = pageUrl ? { '@context': 'https://schema.org', '@graph': [
     <div class="actions"><a class="btn btn-primary" href="/contact">اطلب معاينة وعرض سعر</a><a class="btn btn-secondary" href="tel:+201031037094">اتصل: 01031037094</a></div>
   </div></div>
   <article class="content prose section">
+    {service.summary && <aside class="note" aria-label="خلاصة الخدمة"><h2>خلاصة الخدمة ومتى تطلبها</h2><p>{service.summary}</p></aside>}
     <ContentIllustration slug={service.slug} />
     <nav class="toc" aria-label="محتويات الخدمة">{service.sections.map((item,index) => <a href={`#section-${index}`}>{item.title}</a>)}{service.comparison && <a href="#comparison">جدول المقارنة</a>}<a href="#quote">تجهيز طلب السعر</a><a href="#questions">أسئلة شائعة</a></nav>
     {service.sections.map((item,index) => <>

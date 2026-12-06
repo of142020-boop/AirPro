@@ -13,6 +13,7 @@ export interface ServiceContent {
   slug: string;
   title: string;
   shortTitle?: string;
+  summary?: string;
   description: string;
   sections: ContentSection[];
   faq: { question: string; answer: string }[];

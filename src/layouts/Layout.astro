@@ -1,12 +1,12 @@
 ---
-import '../styles/global.css';
-import { launchReady } from '../../config/launch.mjs';
-import { getBusinessSchema } from '../lib/business';
+import "../styles/global.css";
+import { launchReady } from "../../config/launch.mjs";
+import { getBusinessSchema } from "../lib/business";
 interface Props {
   title: string;
   description: string;
   noindex?: boolean;
-  ogType?: 'website' | 'article';
+  ogType?: "website" | "article";
   image?: string;
   imageAlt?: string;
 }
@@ -14,21 +14,66 @@ const {
   title,
   description,
   noindex = false,
-  ogType = 'website',
+  ogType = "website",
   image,
-  imageAlt = 'إير برو | خدمات تأسيس وتركيب وصيانة الشفاطات وأنظمة التهوية في مصر',
+  imageAlt = "إير برو | خدمات تأسيس وتركيب وصيانة الشفاطات وأنظمة التهوية في مصر",
 } = Astro.props;
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
-const socialImagePath = image && /\.(?:png|jpe?g|webp)$/i.test(image) ? image : '/og-image.png';
-const socialImageUrl = Astro.site ? new URL(socialImagePath, Astro.site).href : undefined;
+const canonical = Astro.site
+  ? new URL(Astro.url.pathname, Astro.site).href
+  : undefined;
+const socialImagePath =
+  image && /\.(?:png|jpe?g|webp)$/i.test(image) ? image : "/og-image.png";
+const socialImageUrl = Astro.site
+  ? new URL(socialImagePath, Astro.site).href
+  : undefined;
 const indexable = launchReady && !!canonical && !noindex;
-const nav = [['/', 'الرئيسية'], ['/services', 'الخدمات'], ['/blog', 'دليل التهوية'], ['/about', 'من نحن'], ['/contact', 'تواصل معنا']];
-const active = (href: string) => href === '/' ? Astro.url.pathname === '/' : Astro.url.pathname === href || Astro.url.pathname.startsWith(href + '/');
-const schema = canonical && Astro.site ? { '@context': 'https://schema.org', '@graph': [
-  getBusinessSchema(Astro.site),
-  { '@type': 'WebPage', '@id': `${canonical}#webpage`, name: title, description, url: canonical, inLanguage: 'ar-EG', publisher: { '@id': new URL('/#business', Astro.site).href } },
-] } : undefined;
+const nav = [
+  ["/", "الرئيسية"],
+  ["/services", "الخدمات"],
+  ["/blog", "دليل التهوية"],
+  ["/about", "من نحن"],
+  ["/contact", "تواصل معنا"],
+];
+const active = (href: string) =>
+  href === "/"
+    ? Astro.url.pathname === "/"
+    : Astro.url.pathname === href || Astro.url.pathname.startsWith(href + "/");
+const websiteId = Astro.site
+  ? new URL("/#website", Astro.site).href
+  : undefined;
+const businessId = Astro.site
+  ? new URL("/#business", Astro.site).href
+  : undefined;
+const schema =
+  canonical && Astro.site && websiteId && businessId
+    ? {
+        "@context": "https://schema.org",
+        "@graph": [
+          getBusinessSchema(Astro.site),
+          {
+            "@type": "WebSite",
+            "@id": websiteId,
+            url: Astro.site.href,
+            name: "إير برو | AirPro",
+            alternateName: ["إير برو", "AirPro"],
+            inLanguage: "ar-EG",
+            publisher: { "@id": businessId },
+          },
+          {
+            "@type": "WebPage",
+            "@id": `${canonical}#webpage`,
+            name: title,
+            description,
+            url: canonical,
+            inLanguage: "ar-EG",
+            isPartOf: { "@id": websiteId },
+            publisher: { "@id": businessId },
+          },
+        ],
+      }
+    : undefined;
 ---
+
 <!doctype html>
 <html lang="ar" dir="rtl">
   <head>
@@ -36,7 +81,10 @@ const schema = canonical && Astro.site ? { '@context': 'https://schema.org', '@g
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content={indexable ? 'index,follow' : 'noindex,follow'} />
+    <meta
+      name="robots"
+      content={indexable ? "index,follow" : "noindex,follow"}
+    />
     {canonical && <link rel="canonical" href={canonical} />}
     <meta property="og:locale" content="ar_EG" />
     <meta property="og:type" content={ogType} />
@@ -55,41 +103,124 @@ const schema = canonical && Astro.site ? { '@context': 'https://schema.org', '@g
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" />
-    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\u003c')} />}
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap"
+    />
+    {schema && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify(schema).replace(/</g, "\u003c")}
+      />
+    )}
   </head>
   <body>
-    <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+    <a class="skip-link" href="#main">
+      انتقل إلى المحتوى
+    </a>
     <header class="site-header">
-      <a href="/" class="brand" aria-label="إير برو، الصفحة الرئيسية"><img src="/brand/airpro-logo.svg" alt="إير برو | AirPro للشفاطات والتهوية" width="260" height="76" fetchpriority="high" /></a>
+      <a href="/" class="brand" aria-label="إير برو، الصفحة الرئيسية">
+        <img
+          src="/brand/airpro-logo.svg"
+          alt="إير برو | AirPro للشفاطات والتهوية"
+          width="260"
+          height="76"
+          fetchpriority="high"
+        />
+      </a>
       <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
-        {nav.map(([href, label]) => <a href={href} aria-current={active(href) ? 'page' : undefined}>{label}</a>)}
+        {nav.map(([href, label]) => (
+          <a href={href} aria-current={active(href) ? "page" : undefined}>
+            {label}
+          </a>
+        ))}
       </nav>
       <div class="header-actions">
-        <a class="btn btn-primary header-book" href="/contact">احجز معاينة</a>
-        <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false">القائمة</button>
+        <a class="btn btn-primary header-book" href="/contact">
+          احجز معاينة
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          القائمة
+        </button>
       </div>
     </header>
-    <main id="main"><slot /></main>
+    <main id="main">
+      <slot />
+    </main>
     <footer class="site-footer">
       <div class="content footer-grid">
-        <div><a class="brand" href="/" aria-label="إير برو، الصفحة الرئيسية"><img src="/brand/airpro-logo-light.svg" alt="إير برو | AirPro للشفاطات والتهوية" width="260" height="76" loading="lazy" /></a><p>خدمات تأسيس وتركيب الشفاطات وصيانة أنظمة التهوية في جميع أنحاء مصر. نوضح نطاق العمل والخامات المطلوبة قبل التنفيذ.</p><a href="/about">عن إير برو ومنهجية العمل</a></div>
-        <div><h2>خدمات الشفاطات</h2><a href="/services/home-hood">تأسيس شفاط المطبخ</a><a href="/services/bathroom-fans">شفاطات الحمامات</a><a href="/services/restaurants-hood">هود ومداخن المطاعم</a><a href="/services/industrial-blowers">البلاورات والشفاطات الصناعية</a><a href="/services/exhaust-ducts">دكت الشفط والتهوية</a><a href="/services/maintenance">الصيانة والتنظيف</a></div>
-        <div><h2>تواصل معنا</h2><a href="tel:+201031037094" dir="ltr">01031037094</a><a href="https://wa.me/201031037094">أرسل تفاصيل الطلب على واتساب</a><a href="/contact">الحجز والاستفسارات</a><a href="/blog">دليل الشفاطات والتهوية</a></div>
+        <div>
+          <a class="brand" href="/" aria-label="إير برو، الصفحة الرئيسية">
+            <img
+              src="/brand/airpro-logo-light.svg"
+              alt="إير برو | AirPro للشفاطات والتهوية"
+              width="260"
+              height="76"
+              loading="lazy"
+            />
+          </a>
+          <p>
+            خدمات تأسيس وتركيب الشفاطات وصيانة أنظمة التهوية في جميع أنحاء مصر.
+            نوضح نطاق العمل والخامات المطلوبة قبل التنفيذ.
+          </p>
+          <a href="/about">عن إير برو ومنهجية العمل</a>
+        </div>
+        <div>
+          <h2>خدمات الشفاطات</h2>
+          <a href="/services/home-hood">تأسيس شفاط المطبخ</a>
+          <a href="/services/bathroom-fans">شفاطات الحمامات</a>
+          <a href="/services/restaurants-hood">هود ومداخن المطاعم</a>
+          <a href="/services/industrial-blowers">
+            البلاورات والشفاطات الصناعية
+          </a>
+          <a href="/services/exhaust-ducts">دكت الشفط والتهوية</a>
+          <a href="/services/maintenance">الصيانة والتنظيف</a>
+        </div>
+        <div>
+          <h2>تواصل معنا</h2>
+          <a href="tel:+201031037094" dir="ltr">
+            01031037094
+          </a>
+          <a href="https://wa.me/201031037094">أرسل تفاصيل الطلب على واتساب</a>
+          <a href="/contact">الحجز والاستفسارات</a>
+          <a href="/blog">دليل الشفاطات والتهوية</a>
+        </div>
       </div>
-      <div class="content footer-bottom"><p>© {new Date().getFullYear()} إير برو (AirPro)</p><a href="/privacy">الخصوصية</a><a href="/terms">شروط الخدمة</a></div>
+      <div class="content footer-bottom">
+        <p>© {new Date().getFullYear()} إير برو (AirPro)</p>
+        <a href="/privacy">الخصوصية</a>
+        <a href="/terms">شروط الخدمة</a>
+      </div>
     </footer>
     <script>
-      const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
-      const nav = document.querySelector<HTMLElement>('#site-nav');
-      const closeMenu = () => { toggle?.setAttribute('aria-expanded', 'false'); nav?.classList.remove('is-open'); };
-      toggle?.addEventListener('click', () => {
-        const open = toggle.getAttribute('aria-expanded') !== 'true';
-        toggle.setAttribute('aria-expanded', String(open));
-        nav?.classList.toggle('is-open', open);
+      const toggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
+      const nav = document.querySelector<HTMLElement>("#site-nav");
+      const closeMenu = () => {
+        toggle?.setAttribute("aria-expanded", "false");
+        nav?.classList.remove("is-open");
+      };
+      toggle?.addEventListener("click", () => {
+        const open = toggle.getAttribute("aria-expanded") !== "true";
+        toggle.setAttribute("aria-expanded", String(open));
+        nav?.classList.toggle("is-open", open);
       });
-      nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-      document.addEventListener('keydown', event => { if (event.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') { closeMenu(); toggle.focus(); } });
+      nav
+        ?.querySelectorAll("a")
+        .forEach((link) => link.addEventListener("click", closeMenu));
+      document.addEventListener("keydown", (event) => {
+        if (
+          event.key === "Escape" &&
+          toggle?.getAttribute("aria-expanded") === "true"
+        ) {
+          closeMenu();
+          toggle.focus();
+        }
+      });
     </script>
   </body>
 </html>
