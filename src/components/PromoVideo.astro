@@ -1,0 +1,78 @@
+---
+interface Props {
+  heading?: string;
+  includeSchema?: boolean;
+}
+const {
+  heading = 'شاهد تعريف إير برو في دقيقة',
+  includeSchema = true,
+} = Astro.props;
+
+const pageUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+const businessId = Astro.site ? new URL('/#business', Astro.site).href : undefined;
+const videoSchema =
+  includeSchema && Astro.site && pageUrl && businessId
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'VideoObject',
+        '@id': `${pageUrl}#promo-video`,
+        name: 'تعريف إير برو (AirPro): تأسيس وتركيب وصيانة الشفاطات والتهوية في مصر',
+        description:
+          'فيديو تعريفي مدته دقيقة يوضح خدمات إير برو في تأسيس وتركيب شفاطات المطابخ والحمامات والشفط المركزي وهود ومداخن المطاعم والبلاورات الصناعية ودكت الشفط والتكييف والصيانة في جميع أنحاء مصر.',
+        thumbnailUrl: new URL('/media/airpro-promo-poster.webp', Astro.site).href,
+        contentUrl: new URL('/media/airpro-promo.mp4', Astro.site).href,
+        embedUrl: pageUrl,
+        uploadDate: '2026-12-18',
+        duration: 'PT59S',
+        inLanguage: 'ar-EG',
+        publisher: { '@id': businessId },
+      }
+    : undefined;
+---
+
+{videoSchema && (
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(videoSchema).replace(/</g, '\u003c')}
+  />
+)}
+
+<section class="section promo-video-section" aria-labelledby="promo-video-heading">
+  <div class="promo-video-card">
+    <div class="promo-video-copy">
+      <p class="eyebrow">فيديو تعريفي · 59 ثانية</p>
+      <h2 id="promo-video-heading">{heading}</h2>
+      <p>
+        ملخص سريع يوضح كيف نبدأ بمراجعة الموديل ومسار الهواء قبل التنفيذ؛ من شفاطات المطابخ
+        المنزلية والحمامات والشفط المركزي، حتى هود ومداخن المطاعم والبلاورات الصناعية ودكت
+        الشفط والتكييف والصيانة في جميع أنحاء مصر.
+      </p>
+      <ul class="promo-video-list">
+        <li>تأسيس وتركيب شفاطات المطابخ: البلت إن والهرمي والمسطح والشباك.</li>
+        <li>شفاطات الحمامات السقفية والحائطية وشبكات الشفط المركزي قبل إغلاق الجبس.</li>
+        <li>هود ومداخن المطاعم والبلاورات الصناعية وتصنيع وعزل الدكت.</li>
+        <li>صيانة الشفاطات وتنظيف هود المطاعم بتشخيص دقيق قبل تغيير أي قطعة.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="/contact">اطلب معاينة وعرض سعر</a>
+        <a class="btn btn-secondary" href="https://wa.me/201031037094">تواصل على واتساب</a>
+      </div>
+    </div>
+    <div class="promo-video-frame">
+      <video
+        class="promo-video-player"
+        controls
+        playsinline
+        preload="none"
+        poster="/media/airpro-promo-poster.webp"
+        width="720"
+        height="1280"
+        aria-label="فيديو تعريفي لخدمات إير برو للشفاطات وأنظمة التهوية في مصر"
+      >
+        <source src="/media/airpro-promo.mp4" type="video/mp4" />
+        متصفحك لا يدعم تشغيل الفيديو المباشر؛ يمكنك{" "}
+        <a href="/media/airpro-promo.mp4">مشاهدة أو تحميل الفيديو التعريفي</a>.
+      </video>
+    </div>
+  </div>
+</section>

@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import ContentIllustration from "../components/ContentIllustration.astro";
+import PromoVideo from "../components/PromoVideo.astro";
 import illustrations from "../data/illustrations.json";
 import { getPageSeo } from "../lib/seo";
 const seo = getPageSeo("/");
@@ -59,6 +60,7 @@ const featured = [
                 </a>
             </div>
         </section>
+        <PromoVideo />
         <section class="section">
             <h2>تأسيس جديد أم مشكلة في نظام قائم؟</h2>
             <div class="grid">
