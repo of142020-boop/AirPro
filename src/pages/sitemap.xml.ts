@@ -3,8 +3,8 @@ import guides from '../data/guides.json';
 import selectionGuides from '../data/selection-guides.json';
 
 const lastModByRoute = new Map<string, string>([
-  ['/blog/how-to-install-kitchen-hood', '2026-12-05'],
-  ['/blog/kitchen-hood-repairs', '2026-12-04'],
+  ['/blog/how-to-install-kitchen-hood', '2026-12-18'],
+  ['/blog/kitchen-hood-repairs', '2026-12-18'],
 ]);
 for (const guide of [...guides, ...selectionGuides]) {
   if (guide.reviewedAt) lastModByRoute.set(`/blog/${guide.slug}`, guide.reviewedAt);
