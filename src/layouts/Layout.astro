@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import { launchReady } from "../../config/launch.mjs";
-import { getBusinessSchema } from "../lib/business";
+import { getBusinessSchema, STORE_URL } from "../lib/business";
 interface Props {
   title: string;
   description: string;
@@ -30,6 +30,7 @@ const indexable = launchReady && !!canonical && !noindex;
 const nav = [
   ["/", "الرئيسية"],
   ["/services", "الخدمات"],
+  [STORE_URL, "المتجر"],
   ["/blog", "دليل التهوية"],
   ["/about", "من نحن"],
   ["/contact", "تواصل معنا"],
@@ -180,6 +181,25 @@ const schema =
           </a>
           <a href="/services/exhaust-ducts">دكت الشفط والتهوية</a>
           <a href="/services/maintenance">الصيانة والتنظيف</a>
+        </div>
+        <div>
+          <h2>متجر إير برو</h2>
+          <a href={STORE_URL}>تسوق جميع المنتجات</a>
+          <a href={`${STORE_URL}/category/kitchen-hoods`}>
+            شفاطات المطبخ 60 و90 سم
+          </a>
+          <a href={`${STORE_URL}/category/bathroom-central`}>
+            شفاطات الحمام والشفط المركزي
+          </a>
+          <a href={`${STORE_URL}/category/filters-parts`}>
+            فلاتر وقطع غيار الشفاط
+          </a>
+          <a href={`${STORE_URL}/category/ducts-accessories`}>
+            خرطوم ودكت الصاج والجريلات
+          </a>
+          <a href={`${STORE_URL}/category/commercial-blowers`}>
+            هود المطاعم والبلاورات
+          </a>
         </div>
         <div>
           <h2>تواصل معنا</h2>

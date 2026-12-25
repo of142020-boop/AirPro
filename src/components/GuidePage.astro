@@ -8,12 +8,14 @@ import illustrations from '../data/illustrations.json';
 import guideData from '../data/guides.json';
 import selectionGuides from '../data/selection-guides.json';
 import { getPageSeo } from '../lib/seo';
+import { getStoreLink } from '../lib/business';
 import type { GuideContent } from '../types/content';
 interface Props { slug: string; }
 const guides: GuideContent[] = [...guideData, ...selectionGuides];
 const guide = guides.find(item => item.slug === Astro.props.slug);
 if (!guide) throw new Error('Unknown guide');
 const seo = getPageSeo(`/blog/${guide.slug}`);
+const storeLink = getStoreLink(guide.slug);
 const illustration = illustrations[guide.slug as keyof typeof illustrations];
 const shortLabel = guide.shortTitle || seo.primary.replace(/^افضل /, 'أفضل ');
 const formattedDate = guide.reviewedAt
@@ -31,7 +33,7 @@ const formattedDate = guide.reviewedAt
 {guide.sections.map((section,index) => <section id={`section-${index}`}><h2>{section.title}</h2><p>{section.text}</p>{section.subsections?.map(subsection => <><h3>{subsection.title}</h3><p>{subsection.text}</p></>)}{!!section.bullets?.length && <ul>{section.bullets.map(text => <li>{text}</li>)}</ul>}</section>)}
 {guide.comparison && <section id="comparison"><h2>مقارنة تساعدك على مراجعة الاختيار</h2><ComparisonTable comparison={guide.comparison} /></section>}
 {!!guide.faq?.length && <section id="questions"><h2>أسئلة شائعة قبل اتخاذ القرار</h2>{guide.faq.map(item => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</section>}
-<section id="next-steps"><h2>خطوتك التالية حسب حالة الموقع</h2><p>راجع الخدمة أو الدليل المرتبط بمرحلة مشروعك:</p><ul>{seo.related.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul><div class="note"><p>جهّز صور المكان والمنطقة ورقم الموديل أو مخطط الشبكة لمراجعة نطاق العمل وما يحتاج معاينة.</p><a class="btn btn-primary" href="/contact">جهّز طلب المعاينة</a></div></section>
+<section id="next-steps"><h2>خطوتك التالية حسب حالة الموقع</h2><p>راجع الخدمة أو الدليل المرتبط بمرحلة مشروعك:</p><ul>{seo.related.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul><div class="note"><p>{storeLink.note}</p><div class="actions"><a class="btn btn-primary" href="/contact">جهّز طلب المعاينة</a><a class="btn btn-secondary" href={storeLink.url}>{storeLink.label}</a></div></div></section>
 <section id="references"><h2>مراجع فنية للمراجعة</h2><p>توضح هذه المراجع المبادئ العامة؛ وتظل تعليمات المعدة ومتطلبات الموقع والتصميم الهندسي المرجع الخاص بالتنفيذ. ذكر المصنّع لا يعني وكالة أو اعتمادًا.</p><ul>{guide.references.map(link => <li><a href={link.href}>{link.text}</a></li>)}</ul></section>
 </article>
 </Layout>

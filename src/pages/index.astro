@@ -4,6 +4,7 @@ import ContentIllustration from "../components/ContentIllustration.astro";
 import PromoVideo from "../components/PromoVideo.astro";
 import illustrations from "../data/illustrations.json";
 import { getPageSeo } from "../lib/seo";
+import { STORE_URL } from "../lib/business";
 const seo = getPageSeo("/");
 const illustration = illustrations.home;
 const featured = [
@@ -29,6 +30,9 @@ const featured = [
             <div class="actions">
                 <a class="btn btn-primary" href="/contact">
                     أرسل صور الموقع واطلب عرض سعر
+                </a>
+                <a class="btn btn-secondary" href={STORE_URL}>
+                    تصفح متجر إير برو
                 </a>
                 <a class="btn btn-secondary" href="tel:+201031037094">
                     اتصل: 01031037094
@@ -232,16 +236,24 @@ const featured = [
             </div>
         </section>
         <aside class="note">
-            <h2>جهّز قرارك قبل شراء الجهاز أو إغلاق السقف</h2>
+            <h2>تحتاج شراء الشفاط أو الفلاتر أو مستلزمات الدكت؟</h2>
             <p>
-                راجع{" "}
-                <a href="/blog/exhaust-duct-sizing">مقاس دكت شفاط المطبخ</a>، أو
-                تصفح <a href="/blog">كل أدلة الشفاطات والتهوية</a> حسب مرحلة
-                مشروعك.
+                تصفح <a href={STORE_URL}>متجر إير برو الإلكتروني</a> لطلب{" "}
+                <a href={`${STORE_URL}/category/kitchen-hoods`}>شفاطات المطبخ 60 و90 سم</a>،
+                و<a href={`${STORE_URL}/category/bathroom-central`}>شفاطات الحمام والشفط المركزي</a>،
+                و<a href={`${STORE_URL}/category/filters-parts`}>فلاتر الكربون والدهون وقطع الغيار</a>،
+                و<a href={`${STORE_URL}/category/ducts-accessories`}>خرطوم ودكت الصاج والأكواع والجريلات</a>،
+                و<a href={`${STORE_URL}/category/commercial-blowers`}>هود المطاعم والبلاورات</a>{" "}
+                مع خيار إضافة خدمة التأسيس والتركيب في جميع محافظات مصر.
             </p>
-            <a class="btn btn-primary" href="https://wa.me/201031037094">
-                أرسل تفاصيل المشروع
-            </a>
+            <div class="actions">
+                <a class="btn btn-primary" href={STORE_URL}>
+                    ادخل متجر إير برو الآن
+                </a>
+                <a class="btn btn-secondary" href="https://wa.me/201031037094">
+                    أرسل تفاصيل مشروع التركيب
+                </a>
+            </div>
         </aside>
     </div>
 </Layout>

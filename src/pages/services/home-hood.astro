@@ -5,8 +5,9 @@ import ContentIllustration from '../../components/ContentIllustration.astro';
 import illustrations from '../../data/illustrations.json';
 import homeHoodData from '../../data/home-hood-seo.json';
 import { getPageSeo } from '../../lib/seo';
-import { serviceArea } from '../../lib/business';
+import { getStoreLink, serviceArea } from '../../lib/business';
 const pageSeo = getPageSeo('/services/home-hood');
+const storeLink = getStoreLink('home-hood');
 const illustration = illustrations['home-hood'];
 const pageUrl = Astro.site ? new URL('/services/home-hood', Astro.site).href : undefined;
 const businessId = Astro.site ? new URL('/#business', Astro.site).href : undefined;
@@ -79,7 +80,7 @@ const schema = pageUrl ? {
       <p>لتجهيز مكانك قبل الزيارة، اقرأ <a href="/blog/how-to-install-kitchen-hood">دليل تجهيز المطبخ لتركيب الشفاط</a>. وإذا لم تختر الجهاز بعد، ابدأ بـ<a href="/blog/kitchen-hood-selection">اختيار شفاط المطبخ قبل الشراء</a> وراجع <a href="/blog/kitchen-hood-size">مقاس الشفاط وأبعاد الوحدة</a>.</p>
     </section>
     <section id="questions"><h2>أسئلة شائعة عن تأسيس وتركيب شفاط المطبخ</h2>{homeHoodData.faq.map(item => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</section>
-    <section class="note"><h2>ابدأ بمراجعة المسار قبل شراء الوصلات</h2><p>أرسل رقم الموديل وصور المطبخ والمنطقة. نراجع إمكانية تنفيذ الخدمة في موقعك ونوضح ما يحتاج معاينة قبل تثبيت نطاق العمل والسعر.</p><div class="actions"><a class="btn btn-primary" href="/contact">اطلب معاينة وعرض سعر</a><a class="btn btn-secondary" href="tel:+201031037094">اتصل: 01031037094</a></div></section>
+    <section class="note"><h2>ابدأ بمراجعة المسار أو تسوق الشفاط ومستلزمات الدكت</h2><p>{storeLink.note}</p><div class="actions"><a class="btn btn-primary" href="/contact">اطلب معاينة وعرض سعر</a><a class="btn btn-secondary" href={storeLink.url}>{storeLink.label}</a><a class="btn btn-secondary" href="tel:+201031037094">اتصل: 01031037094</a></div></section>
     <section><h2>مراجع مواصفات التركيب</h2><p>تختلف المواصفات بحسب الموديل. راجع <a href="https://www.bosch-home.co.uk/products/cooking-baking/cooker-hoods/installation-faq">إرشادات Bosch عن تركيب الشفاط والدكت</a> ودليل جهازك قبل التنفيذ؛ ذكر العلامة مرجع فني ولا يعني وكالة أو اعتمادًا.</p></section>
     <section><h2>تأسيس المسار ومراجعة المقاسات</h2><p>لأعمال المسار والوصلات راجع <a href="/services/exhaust-ducts">دكت شفاط وتأسيس مجاري الطرد</a>، واقرأ <a href="/blog/exhaust-duct-sizing">مقاس دكت شفاط المطبخ وتأثير الأكواع</a> قبل تجهيز الفتحة.</p></section>
   </article>
